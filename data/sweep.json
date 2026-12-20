@@ -1,0 +1,8 @@
+{
+  "days": 60,
+  "expected": 170,
+  "observable": 170,
+  "detected_observable": 170,
+  "false_alarms": 0,
+  "misses": []
+}

@@ -1,0 +1,1380 @@
+Frame 0000 | 2026-12-18 06:00:00 | a security guard in uniform at the gate booth
+Frame 0001 | 2026-12-18 06:00:15 | a security guard in uniform at the gate booth
+Frame 0002 | 2026-12-18 06:00:30 | the uniformed security guard at the gate booth
+Frame 0003 | 2026-12-18 06:00:45 | the uniformed security guard at the gate booth
+Frame 0004 | 2026-12-18 06:01:00 | Parking area quiet, no movement
+Frame 0005 | 2026-12-18 06:01:15 | No activity in the parking lot
+Frame 0006 | 2026-12-18 06:01:30 | Parking area quiet, no movement
+Frame 0007 | 2026-12-18 06:01:45 | No activity in the parking lot
+Frame 0008 | 2026-12-18 06:02:00 | Office block quiet, no one outside
+Frame 0009 | 2026-12-18 06:02:15 | No activity around the office
+Frame 0010 | 2026-12-18 06:02:30 | Office block quiet, no one outside
+Frame 0011 | 2026-12-18 06:02:45 | No activity around the office
+Frame 0012 | 2026-12-18 06:03:00 | Fence line clear, no movement
+Frame 0013 | 2026-12-18 06:03:15 | No activity along the north fence
+Frame 0014 | 2026-12-18 06:03:30 | Fence line clear, no movement
+Frame 0015 | 2026-12-18 06:03:45 | No activity along the north fence
+Frame 0016 | 2026-12-18 06:04:00 | No activity at the fuel store
+Frame 0017 | 2026-12-18 06:04:15 | No activity at the fuel store
+Frame 0018 | 2026-12-18 06:04:30 | Fuel store locked, no one around
+Frame 0019 | 2026-12-18 06:04:45 | No activity at the fuel store
+Frame 0020 | 2026-12-18 06:05:00 | Loading bays empty, no movement
+Frame 0021 | 2026-12-18 06:05:15 | Loading bays empty, no movement
+Frame 0022 | 2026-12-18 06:05:30 | No activity at the loading dock
+Frame 0023 | 2026-12-18 06:05:45 | No activity at the loading dock
+Frame 0024 | 2026-12-18 06:06:00 | No movement around the garage
+Frame 0025 | 2026-12-18 06:06:15 | Garage shutters closed, no activity
+Frame 0026 | 2026-12-18 06:06:30 | Garage shutters closed, no activity
+Frame 0027 | 2026-12-18 06:06:45 | No movement around the garage
+Frame 0028 | 2026-12-18 06:07:00 | the uniformed security guard at the gate booth
+Frame 0029 | 2026-12-18 06:07:15 | No one at the gate, barrier down
+Frame 0030 | 2026-12-18 06:07:30 | the uniformed security guard at the gate booth
+Frame 0031 | 2026-12-18 06:07:45 | a security guard in uniform at the gate booth
+Frame 0032 | 2026-12-18 06:08:00 | No activity in the parking lot
+Frame 0033 | 2026-12-18 06:08:15 | No activity in the parking lot
+Frame 0034 | 2026-12-18 06:08:30 | Parking area quiet, no movement
+Frame 0035 | 2026-12-18 06:08:45 | Parking area quiet, no movement
+Frame 0036 | 2026-12-18 06:09:00 | Office block quiet, no one outside
+Frame 0037 | 2026-12-18 06:09:15 | Office block quiet, no one outside
+Frame 0038 | 2026-12-18 06:09:30 | No activity around the office
+Frame 0039 | 2026-12-18 06:09:45 | Office block quiet, no one outside
+Frame 0040 | 2026-12-18 06:10:00 | No activity along the north fence
+Frame 0041 | 2026-12-18 06:10:15 | No activity along the north fence
+Frame 0042 | 2026-12-18 06:10:30 | Fence line clear, no movement
+Frame 0043 | 2026-12-18 06:10:45 | Fence line clear, no movement
+Frame 0044 | 2026-12-18 06:11:00 | No activity at the fuel store
+Frame 0045 | 2026-12-18 06:11:15 | Fuel store locked, no one around
+Frame 0046 | 2026-12-18 06:11:30 | No activity at the fuel store
+Frame 0047 | 2026-12-18 06:11:45 | No activity at the fuel store
+Frame 0048 | 2026-12-18 06:12:00 | Loading bays empty, no movement
+Frame 0049 | 2026-12-18 06:12:15 | Loading bays empty, no movement
+Frame 0050 | 2026-12-18 06:12:30 | Loading bays empty, no movement
+Frame 0051 | 2026-12-18 06:12:45 | No activity at the loading dock
+Frame 0052 | 2026-12-18 06:13:00 | No movement around the garage
+Frame 0053 | 2026-12-18 06:13:15 | Garage shutters closed, no activity
+Frame 0054 | 2026-12-18 06:13:30 | No movement around the garage
+Frame 0055 | 2026-12-18 06:13:45 | No movement around the garage
+Frame 0056 | 2026-12-18 06:14:00 | a security guard in uniform at the gate booth
+Frame 0057 | 2026-12-18 06:14:15 | a security guard in uniform at the gate booth
+Frame 0058 | 2026-12-18 06:14:30 | the uniformed security guard at the gate booth
+Frame 0059 | 2026-12-18 06:14:45 | a security guard in uniform at the gate booth
+Frame 0060 | 2026-12-18 06:15:00 | Parking area quiet, no movement
+Frame 0061 | 2026-12-18 06:15:15 | Parking area quiet, no movement
+Frame 0062 | 2026-12-18 06:15:30 | No activity in the parking lot
+Frame 0063 | 2026-12-18 06:15:45 | Parking area quiet, no movement
+Frame 0064 | 2026-12-18 06:16:00 | No activity around the office
+Frame 0065 | 2026-12-18 06:16:15 | No activity around the office
+Frame 0066 | 2026-12-18 06:16:30 | No activity around the office
+Frame 0067 | 2026-12-18 06:16:45 | Office block quiet, no one outside
+Frame 0068 | 2026-12-18 06:17:00 | No activity along the north fence
+Frame 0069 | 2026-12-18 06:17:15 | Fence line clear, no movement
+Frame 0070 | 2026-12-18 06:17:30 | Fence line clear, no movement
+Frame 0071 | 2026-12-18 06:17:45 | Fence line clear, no movement
+Frame 0072 | 2026-12-18 06:18:00 | No activity at the fuel store
+Frame 0073 | 2026-12-18 06:18:15 | No activity at the fuel store
+Frame 0074 | 2026-12-18 06:18:30 | Fuel store locked, no one around
+Frame 0075 | 2026-12-18 06:18:45 | Fuel store locked, no one around
+Frame 0076 | 2026-12-18 06:19:00 | No activity at the loading dock
+Frame 0077 | 2026-12-18 06:19:15 | Loading bays empty, no movement
+Frame 0078 | 2026-12-18 06:19:30 | Loading bays empty, no movement
+Frame 0079 | 2026-12-18 06:19:45 | Loading bays empty, no movement
+Frame 0080 | 2026-12-18 06:20:00 | No movement around the garage
+Frame 0081 | 2026-12-18 06:20:15 | No movement around the garage
+Frame 0082 | 2026-12-18 06:20:30 | No movement around the garage
+Frame 0083 | 2026-12-18 06:20:45 | No movement around the garage
+Frame 0084 | 2026-12-18 06:21:00 | the uniformed security guard at the gate booth
+Frame 0085 | 2026-12-18 06:21:15 | a security guard in uniform at the gate booth
+Frame 0086 | 2026-12-18 06:21:30 | the uniformed security guard at the gate booth
+Frame 0087 | 2026-12-18 06:21:45 | the uniformed security guard at the gate booth
+Frame 0088 | 2026-12-18 06:22:00 | Parking area quiet, no movement
+Frame 0089 | 2026-12-18 06:22:15 | No activity in the parking lot
+Frame 0090 | 2026-12-18 06:22:30 | No activity in the parking lot
+Frame 0091 | 2026-12-18 06:22:45 | No activity in the parking lot
+Frame 0092 | 2026-12-18 06:23:00 | Office block quiet, no one outside
+Frame 0093 | 2026-12-18 06:23:15 | No activity around the office
+Frame 0094 | 2026-12-18 06:23:30 | Office block quiet, no one outside
+Frame 0095 | 2026-12-18 06:23:45 | No activity around the office
+Frame 0096 | 2026-12-18 06:24:00 | No activity along the north fence
+Frame 0097 | 2026-12-18 06:24:15 | No activity along the north fence
+Frame 0098 | 2026-12-18 06:24:30 | No activity along the north fence
+Frame 0099 | 2026-12-18 06:24:45 | Fence line clear, no movement
+Frame 0100 | 2026-12-18 06:25:00 | Fuel store locked, no one around
+Frame 0101 | 2026-12-18 06:25:15 | No activity at the fuel store
+Frame 0102 | 2026-12-18 06:25:30 | Fuel store locked, no one around
+Frame 0103 | 2026-12-18 06:25:45 | No activity at the fuel store
+Frame 0104 | 2026-12-18 06:26:00 | No activity at the loading dock
+Frame 0105 | 2026-12-18 06:26:15 | No activity at the loading dock
+Frame 0106 | 2026-12-18 06:26:30 | Loading bays empty, no movement
+Frame 0107 | 2026-12-18 06:26:45 | Loading bays empty, no movement
+Frame 0108 | 2026-12-18 06:27:00 | Garage shutters closed, no activity
+Frame 0109 | 2026-12-18 06:27:15 | No movement around the garage
+Frame 0110 | 2026-12-18 06:27:30 | Garage shutters closed, no activity
+Frame 0111 | 2026-12-18 06:27:45 | Garage shutters closed, no activity
+Frame 0112 | 2026-12-18 06:28:00 | a security guard in uniform at the gate booth
+Frame 0113 | 2026-12-18 06:28:15 | the uniformed security guard at the gate booth
+Frame 0114 | 2026-12-18 06:28:30 | the uniformed security guard at the gate booth
+Frame 0115 | 2026-12-18 06:28:45 | a security guard in uniform at the gate booth
+Frame 0116 | 2026-12-18 06:29:00 | Parking area quiet, no movement
+Frame 0117 | 2026-12-18 06:29:15 | No activity in the parking lot
+Frame 0118 | 2026-12-18 06:29:30 | Parking area quiet, no movement
+Frame 0119 | 2026-12-18 06:29:45 | Parking area quiet, no movement
+Frame 0120 | 2026-12-18 06:30:00 | No activity around the office
+Frame 0121 | 2026-12-18 06:30:15 | Office block quiet, no one outside
+Frame 0122 | 2026-12-18 06:30:30 | No activity around the office
+Frame 0123 | 2026-12-18 06:30:45 | Office block quiet, no one outside
+Frame 0124 | 2026-12-18 06:31:00 | Fence line clear, no movement
+Frame 0125 | 2026-12-18 06:31:15 | No activity along the north fence
+Frame 0126 | 2026-12-18 06:31:30 | No activity along the north fence
+Frame 0127 | 2026-12-18 06:31:45 | No activity along the north fence
+Frame 0128 | 2026-12-18 06:32:00 | Fuel store locked, no one around
+Frame 0129 | 2026-12-18 06:32:15 | No activity at the fuel store
+Frame 0130 | 2026-12-18 06:32:30 | Fuel store locked, no one around
+Frame 0131 | 2026-12-18 06:32:45 | No activity at the fuel store
+Frame 0132 | 2026-12-18 06:33:00 | No activity at the loading dock
+Frame 0133 | 2026-12-18 06:33:15 | No activity at the loading dock
+Frame 0134 | 2026-12-18 06:33:30 | Loading bays empty, no movement
+Frame 0135 | 2026-12-18 06:33:45 | No activity at the loading dock
+Frame 0136 | 2026-12-18 06:34:00 | Garage shutters closed, no activity
+Frame 0137 | 2026-12-18 06:34:15 | No movement around the garage
+Frame 0138 | 2026-12-18 06:34:30 | Garage shutters closed, no activity
+Frame 0139 | 2026-12-18 06:34:45 | Garage shutters closed, no activity
+Frame 0140 | 2026-12-18 06:35:00 | the uniformed security guard at the gate booth
+Frame 0141 | 2026-12-18 06:35:15 | a security guard in uniform at the gate booth
+Frame 0142 | 2026-12-18 06:35:30 | a security guard in uniform at the gate booth
+Frame 0143 | 2026-12-18 06:35:45 | the uniformed security guard at the gate booth
+Frame 0144 | 2026-12-18 06:36:00 | No activity in the parking lot
+Frame 0145 | 2026-12-18 06:36:15 | No activity in the parking lot
+Frame 0146 | 2026-12-18 06:36:30 | Parking area quiet, no movement
+Frame 0147 | 2026-12-18 06:36:45 | No activity in the parking lot
+Frame 0148 | 2026-12-18 06:37:00 | No activity around the office
+Frame 0149 | 2026-12-18 06:37:15 | Office block quiet, no one outside
+Frame 0150 | 2026-12-18 06:37:30 | Office block quiet, no one outside
+Frame 0151 | 2026-12-18 06:37:45 | No activity around the office
+Frame 0152 | 2026-12-18 06:38:00 | Fence line clear, no movement
+Frame 0153 | 2026-12-18 06:38:15 | Fence line clear, no movement
+Frame 0154 | 2026-12-18 06:38:30 | No activity along the north fence
+Frame 0155 | 2026-12-18 06:38:45 | Fence line clear, no movement
+Frame 0156 | 2026-12-18 06:39:00 | Fuel store locked, no one around
+Frame 0157 | 2026-12-18 06:39:15 | Fuel store locked, no one around
+Frame 0158 | 2026-12-18 06:39:30 | Fuel store locked, no one around
+Frame 0159 | 2026-12-18 06:39:45 | No activity at the fuel store
+Frame 0160 | 2026-12-18 06:40:00 | Loading bays empty, no movement
+Frame 0161 | 2026-12-18 06:40:15 | No activity at the loading dock
+Frame 0162 | 2026-12-18 06:40:30 | No activity at the loading dock
+Frame 0163 | 2026-12-18 06:40:45 | Loading bays empty, no movement
+Frame 0164 | 2026-12-18 06:41:00 | No movement around the garage
+Frame 0165 | 2026-12-18 06:41:15 | Garage shutters closed, no activity
+Frame 0166 | 2026-12-18 06:41:30 | Garage shutters closed, no activity
+Frame 0167 | 2026-12-18 06:41:45 | No movement around the garage
+Frame 0168 | 2026-12-18 06:42:00 | the uniformed security guard at the gate booth
+Frame 0169 | 2026-12-18 06:42:15 | a security guard in uniform at the gate booth
+Frame 0170 | 2026-12-18 06:42:30 | a security guard in uniform at the gate booth
+Frame 0171 | 2026-12-18 06:42:45 | a security guard in uniform at the gate booth
+Frame 0172 | 2026-12-18 06:43:00 | No activity in the parking lot
+Frame 0173 | 2026-12-18 06:43:15 | Parking area quiet, no movement
+Frame 0174 | 2026-12-18 06:43:30 | No activity in the parking lot
+Frame 0175 | 2026-12-18 06:43:45 | No activity in the parking lot
+Frame 0176 | 2026-12-18 06:44:00 | Office block quiet, no one outside
+Frame 0177 | 2026-12-18 06:44:15 | No activity around the office
+Frame 0178 | 2026-12-18 06:44:30 | Office block quiet, no one outside
+Frame 0179 | 2026-12-18 06:44:45 | Office block quiet, no one outside
+Frame 0180 | 2026-12-18 09:00:00 | the uniformed security guard at the gate booth
+Frame 0181 | 2026-12-18 09:00:15 | a security guard in uniform at the gate booth
+Frame 0182 | 2026-12-18 09:00:30 | a security guard in uniform at the gate booth
+Frame 0183 | 2026-12-18 09:00:45 | the uniformed security guard at the gate booth
+Frame 0184 | 2026-12-18 09:01:00 | a white Toyota Hiace van parked
+Frame 0185 | 2026-12-18 09:01:15 | a white Toyota Hiace van parked
+Frame 0186 | 2026-12-18 09:01:30 | a white Toyota Hiace van parked
+Frame 0187 | 2026-12-18 09:01:45 | a white Toyota Hiace van parked
+Frame 0188 | 2026-12-18 09:02:00 | Office block quiet, no one outside
+Frame 0189 | 2026-12-18 09:02:15 | No activity around the office
+Frame 0190 | 2026-12-18 09:02:30 | No activity around the office
+Frame 0191 | 2026-12-18 09:02:45 | Office block quiet, no one outside
+Frame 0192 | 2026-12-18 09:03:00 | Fence line clear, no movement
+Frame 0193 | 2026-12-18 09:03:15 | Fence line clear, no movement
+Frame 0194 | 2026-12-18 09:03:30 | Fence line clear, no movement
+Frame 0195 | 2026-12-18 09:03:45 | Fence line clear, no movement
+Frame 0196 | 2026-12-18 09:04:00 | Fuel store locked, no one around
+Frame 0197 | 2026-12-18 09:04:15 | No activity at the fuel store
+Frame 0198 | 2026-12-18 09:04:30 | No activity at the fuel store
+Frame 0199 | 2026-12-18 09:04:45 | No activity at the fuel store
+Frame 0200 | 2026-12-18 09:05:00 | a yellow forklift moving pallets
+Frame 0201 | 2026-12-18 09:05:15 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0202 | 2026-12-18 09:05:30 | a worker in a hi-vis vest unloading boxes
+Frame 0203 | 2026-12-18 09:05:45 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0204 | 2026-12-18 09:06:00 | No movement around the garage
+Frame 0205 | 2026-12-18 09:06:15 | No movement around the garage
+Frame 0206 | 2026-12-18 09:06:30 | No movement around the garage
+Frame 0207 | 2026-12-18 09:06:45 | Garage shutters closed, no activity
+Frame 0208 | 2026-12-18 09:07:00 | Gate area empty
+Frame 0209 | 2026-12-18 09:07:15 | the uniformed security guard at the gate booth
+Frame 0210 | 2026-12-18 09:07:30 | a security guard in uniform at the gate booth
+Frame 0211 | 2026-12-18 09:07:45 | the uniformed security guard at the gate booth
+Frame 0212 | 2026-12-18 09:08:00 | a white Toyota Hiace van parked
+Frame 0213 | 2026-12-18 09:08:15 | a white Toyota Hiace van parked
+Frame 0214 | 2026-12-18 09:08:30 | a white Toyota Hiace van parked
+Frame 0215 | 2026-12-18 09:08:45 | a white Toyota Hiace van parked
+Frame 0216 | 2026-12-18 09:09:00 | No activity around the office
+Frame 0217 | 2026-12-18 09:09:15 | Office block quiet, no one outside
+Frame 0218 | 2026-12-18 09:09:30 | Office block quiet, no one outside
+Frame 0219 | 2026-12-18 09:09:45 | No activity around the office
+Frame 0220 | 2026-12-18 09:10:00 | Fence line clear, no movement
+Frame 0221 | 2026-12-18 09:10:15 | Fence line clear, no movement
+Frame 0222 | 2026-12-18 09:10:30 | No activity along the north fence
+Frame 0223 | 2026-12-18 09:10:45 | No activity along the north fence
+Frame 0224 | 2026-12-18 09:11:00 | No activity at the fuel store
+Frame 0225 | 2026-12-18 09:11:15 | No activity at the fuel store
+Frame 0226 | 2026-12-18 09:11:30 | No activity at the fuel store
+Frame 0227 | 2026-12-18 09:11:45 | Fuel store locked, no one around
+Frame 0228 | 2026-12-18 09:12:00 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0229 | 2026-12-18 09:12:15 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0230 | 2026-12-18 09:12:30 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0231 | 2026-12-18 09:12:45 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0232 | 2026-12-18 09:13:00 | No movement around the garage
+Frame 0233 | 2026-12-18 09:13:15 | Garage shutters closed, no activity
+Frame 0234 | 2026-12-18 09:13:30 | Garage shutters closed, no activity
+Frame 0235 | 2026-12-18 09:13:45 | Garage shutters closed, no activity
+Frame 0236 | 2026-12-18 09:14:00 | the uniformed security guard at the gate booth
+Frame 0237 | 2026-12-18 09:14:15 | a security guard in uniform at the gate booth
+Frame 0238 | 2026-12-18 09:14:30 | a security guard in uniform at the gate booth
+Frame 0239 | 2026-12-18 09:14:45 | the uniformed security guard at the gate booth
+Frame 0240 | 2026-12-18 09:15:00 | a white Toyota Hiace van parked; a blue Ford F-150 pickup parked
+Frame 0241 | 2026-12-18 09:15:15 | a white Toyota Hiace van parked; a blue Ford F-150 pickup parked
+Frame 0242 | 2026-12-18 09:15:30 | a white Toyota Hiace van parked; a blue pickup truck (Ford F150) parked
+Frame 0243 | 2026-12-18 09:15:45 | a white Toyota Hiace van parked; a blue Ford F-150 pickup parked
+Frame 0244 | 2026-12-18 09:16:00 | No activity around the office
+Frame 0245 | 2026-12-18 09:16:15 | Office block quiet, no one outside
+Frame 0246 | 2026-12-18 09:16:30 | Office block quiet, no one outside
+Frame 0247 | 2026-12-18 09:16:45 | Office block quiet, no one outside
+Frame 0248 | 2026-12-18 09:17:00 | Fence line clear, no movement
+Frame 0249 | 2026-12-18 09:17:15 | Fence line clear, no movement
+Frame 0250 | 2026-12-18 09:17:30 | Fence line clear, no movement
+Frame 0251 | 2026-12-18 09:17:45 | No activity along the north fence
+Frame 0252 | 2026-12-18 09:18:00 | Fuel store locked, no one around
+Frame 0253 | 2026-12-18 09:18:15 | Fuel store locked, no one around
+Frame 0254 | 2026-12-18 09:18:30 | No activity at the fuel store
+Frame 0255 | 2026-12-18 09:18:45 | Fuel store locked, no one around
+Frame 0256 | 2026-12-18 09:19:00 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0257 | 2026-12-18 09:19:15 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0258 | 2026-12-18 09:19:30 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0259 | 2026-12-18 09:19:45 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0260 | 2026-12-18 09:20:00 | Garage shutters closed, no activity
+Frame 0261 | 2026-12-18 09:20:15 | No movement around the garage
+Frame 0262 | 2026-12-18 09:20:30 | No movement around the garage
+Frame 0263 | 2026-12-18 09:20:45 | No movement around the garage
+Frame 0264 | 2026-12-18 09:21:00 | a security guard in uniform at the gate booth
+Frame 0265 | 2026-12-18 09:21:15 | a security guard in uniform at the gate booth
+Frame 0266 | 2026-12-18 09:21:30 | the uniformed security guard at the gate booth
+Frame 0267 | 2026-12-18 09:21:45 | the uniformed security guard at the gate booth
+Frame 0268 | 2026-12-18 09:22:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a blue Ford F-150 pickup parked
+Frame 0269 | 2026-12-18 09:22:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a blue pickup truck (Ford F150) parked
+Frame 0270 | 2026-12-18 09:22:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a blue pickup truck (Ford F150) parked
+Frame 0271 | 2026-12-18 09:22:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a blue Ford F150 pickup truck parked
+Frame 0272 | 2026-12-18 09:23:00 | a worker in a hi-vis vest crossing the yard
+Frame 0273 | 2026-12-18 09:23:15 | a worker in a hi-vis vest crossing the yard
+Frame 0274 | 2026-12-18 09:23:30 | a worker in a hi-vis vest crossing the yard
+Frame 0275 | 2026-12-18 09:23:45 | a worker in a hi-vis vest crossing the yard
+Frame 0276 | 2026-12-18 09:24:00 | Fence line clear, no movement
+Frame 0277 | 2026-12-18 09:24:15 | Fence line clear, no movement
+Frame 0278 | 2026-12-18 09:24:30 | Fence line clear, no movement
+Frame 0279 | 2026-12-18 09:24:45 | No activity along the north fence
+Frame 0280 | 2026-12-18 09:25:00 | No activity at the fuel store
+Frame 0281 | 2026-12-18 09:25:15 | No activity at the fuel store
+Frame 0282 | 2026-12-18 09:25:30 | Fuel store locked, no one around
+Frame 0283 | 2026-12-18 09:25:45 | Fuel store locked, no one around
+Frame 0284 | 2026-12-18 09:26:00 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0285 | 2026-12-18 09:26:15 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0286 | 2026-12-18 09:26:30 | a yellow forklift moving pallets
+Frame 0287 | 2026-12-18 09:26:45 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0288 | 2026-12-18 09:27:00 | Garage shutters closed, no activity
+Frame 0289 | 2026-12-18 09:27:15 | Garage shutters closed, no activity
+Frame 0290 | 2026-12-18 09:27:30 | No movement around the garage
+Frame 0291 | 2026-12-18 09:27:45 | No movement around the garage
+Frame 0292 | 2026-12-18 09:28:00 | a security guard in uniform at the gate booth
+Frame 0293 | 2026-12-18 09:28:15 | a security guard in uniform at the gate booth
+Frame 0294 | 2026-12-18 09:28:30 | a security guard in uniform at the gate booth
+Frame 0295 | 2026-12-18 09:28:45 | a security guard in uniform at the gate booth
+Frame 0296 | 2026-12-18 09:29:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a blue pickup truck (Ford F150) parked
+Frame 0297 | 2026-12-18 09:29:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a blue Ford F150 pickup truck parked
+Frame 0298 | 2026-12-18 09:29:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a blue Ford F150 pickup truck parked
+Frame 0299 | 2026-12-18 09:29:45 | a grey Honda City sedan parked; a blue Ford F150 pickup truck parked
+Frame 0300 | 2026-12-18 09:30:00 | Office block quiet, no one outside
+Frame 0301 | 2026-12-18 09:30:15 | No activity around the office
+Frame 0302 | 2026-12-18 09:30:30 | No activity around the office
+Frame 0303 | 2026-12-18 09:30:45 | Office block quiet, no one outside
+Frame 0304 | 2026-12-18 09:31:00 | Fence line clear, no movement
+Frame 0305 | 2026-12-18 09:31:15 | No activity along the north fence
+Frame 0306 | 2026-12-18 09:31:30 | No activity along the north fence
+Frame 0307 | 2026-12-18 09:31:45 | Fence line clear, no movement
+Frame 0308 | 2026-12-18 09:32:00 | Fuel store locked, no one around
+Frame 0309 | 2026-12-18 09:32:15 | Fuel store locked, no one around
+Frame 0310 | 2026-12-18 09:32:30 | Fuel store locked, no one around
+Frame 0311 | 2026-12-18 09:32:45 | No activity at the fuel store
+Frame 0312 | 2026-12-18 09:33:00 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0313 | 2026-12-18 09:33:15 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0314 | 2026-12-18 09:33:30 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0315 | 2026-12-18 09:33:45 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0316 | 2026-12-18 09:34:00 | No movement around the garage
+Frame 0317 | 2026-12-18 09:34:15 | No movement around the garage
+Frame 0318 | 2026-12-18 09:34:30 | Garage shutters closed, no activity
+Frame 0319 | 2026-12-18 09:34:45 | No movement around the garage
+Frame 0320 | 2026-12-18 09:35:00 | a security guard in uniform at the gate booth
+Frame 0321 | 2026-12-18 09:35:15 | a security guard in uniform at the gate booth
+Frame 0322 | 2026-12-18 09:35:30 | a security guard in uniform at the gate booth
+Frame 0323 | 2026-12-18 09:35:45 | a security guard in uniform at the gate booth
+Frame 0324 | 2026-12-18 09:36:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a blue Ford F-150 pickup parked
+Frame 0325 | 2026-12-18 09:36:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a blue Ford F150 pickup truck parked
+Frame 0326 | 2026-12-18 09:36:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a blue Ford F150 pickup truck parked
+Frame 0327 | 2026-12-18 09:36:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a blue Ford F-150 pickup parked
+Frame 0328 | 2026-12-18 09:37:00 | a worker in a hi-vis vest crossing the yard
+Frame 0329 | 2026-12-18 09:37:15 | a worker in a hi-vis vest crossing the yard
+Frame 0330 | 2026-12-18 09:37:30 | a worker in a hi-vis vest crossing the yard
+Frame 0331 | 2026-12-18 09:37:45 | a worker in a hi-vis vest crossing the yard
+Frame 0332 | 2026-12-18 09:38:00 | Fence line clear, no movement
+Frame 0333 | 2026-12-18 09:38:15 | Fence line clear, no movement
+Frame 0334 | 2026-12-18 09:38:30 | Fence line clear, no movement
+Frame 0335 | 2026-12-18 09:38:45 | No activity along the north fence
+Frame 0336 | 2026-12-18 09:39:00 | No activity at the fuel store
+Frame 0337 | 2026-12-18 09:39:15 | Fuel store locked, no one around
+Frame 0338 | 2026-12-18 09:39:30 | No activity at the fuel store
+Frame 0339 | 2026-12-18 09:39:45 | No activity at the fuel store
+Frame 0340 | 2026-12-18 09:40:00 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0341 | 2026-12-18 09:40:15 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0342 | 2026-12-18 09:40:30 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0343 | 2026-12-18 09:40:45 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0344 | 2026-12-18 09:41:00 | No movement around the garage
+Frame 0345 | 2026-12-18 09:41:15 | No movement around the garage
+Frame 0346 | 2026-12-18 09:41:30 | No movement around the garage
+Frame 0347 | 2026-12-18 09:41:45 | No movement around the garage
+Frame 0348 | 2026-12-18 09:42:00 | a security guard in uniform at the gate booth
+Frame 0349 | 2026-12-18 09:42:15 | the uniformed security guard at the gate booth
+Frame 0350 | 2026-12-18 09:42:30 | the uniformed security guard at the gate booth
+Frame 0351 | 2026-12-18 09:42:45 | a security guard in uniform at the gate booth
+Frame 0352 | 2026-12-18 09:43:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0353 | 2026-12-18 09:43:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0354 | 2026-12-18 09:43:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0355 | 2026-12-18 09:43:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0356 | 2026-12-18 09:44:00 | No activity around the office
+Frame 0357 | 2026-12-18 09:44:15 | Office block quiet, no one outside
+Frame 0358 | 2026-12-18 09:44:30 | Office block quiet, no one outside
+Frame 0359 | 2026-12-18 09:44:45 | Office block quiet, no one outside
+Frame 0360 | 2026-12-18 09:45:00 | No activity along the north fence
+Frame 0361 | 2026-12-18 09:45:15 | Fence line clear, no movement
+Frame 0362 | 2026-12-18 09:45:30 | No activity along the north fence
+Frame 0363 | 2026-12-18 09:45:45 | Fence line clear, no movement
+Frame 0364 | 2026-12-18 09:46:00 | No activity at the fuel store
+Frame 0365 | 2026-12-18 09:46:15 | Fuel store locked, no one around
+Frame 0366 | 2026-12-18 09:46:30 | Fuel store locked, no one around
+Frame 0367 | 2026-12-18 09:46:45 | Fuel store locked, no one around
+Frame 0368 | 2026-12-18 09:47:00 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0369 | 2026-12-18 09:47:15 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0370 | 2026-12-18 09:47:30 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0371 | 2026-12-18 09:47:45 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0372 | 2026-12-18 09:48:00 | No movement around the garage
+Frame 0373 | 2026-12-18 09:48:15 | No movement around the garage
+Frame 0374 | 2026-12-18 09:48:30 | No movement around the garage
+Frame 0375 | 2026-12-18 09:48:45 | Garage shutters closed, no activity
+Frame 0376 | 2026-12-18 09:49:00 | a security guard in uniform at the gate booth
+Frame 0377 | 2026-12-18 09:49:15 | a security guard in uniform at the gate booth
+Frame 0378 | 2026-12-18 09:49:30 | the uniformed security guard at the gate booth
+Frame 0379 | 2026-12-18 09:49:45 | a security guard in uniform at the gate booth
+Frame 0380 | 2026-12-18 09:50:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0381 | 2026-12-18 09:50:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0382 | 2026-12-18 09:50:30 | a grey Honda City sedan parked
+Frame 0383 | 2026-12-18 09:50:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0384 | 2026-12-18 09:51:00 | No activity around the office
+Frame 0385 | 2026-12-18 09:51:15 | Office block quiet, no one outside
+Frame 0386 | 2026-12-18 09:51:30 | No activity around the office
+Frame 0387 | 2026-12-18 09:51:45 | Office block quiet, no one outside
+Frame 0388 | 2026-12-18 09:52:00 | No activity along the north fence
+Frame 0389 | 2026-12-18 09:52:15 | No activity along the north fence
+Frame 0390 | 2026-12-18 09:52:30 | Fence line clear, no movement
+Frame 0391 | 2026-12-18 09:52:45 | No activity along the north fence
+Frame 0392 | 2026-12-18 09:53:00 | Fuel store locked, no one around
+Frame 0393 | 2026-12-18 09:53:15 | Fuel store locked, no one around
+Frame 0394 | 2026-12-18 09:53:30 | Fuel store locked, no one around
+Frame 0395 | 2026-12-18 09:53:45 | Fuel store locked, no one around
+Frame 0396 | 2026-12-18 09:54:00 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0397 | 2026-12-18 09:54:15 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0398 | 2026-12-18 09:54:30 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0399 | 2026-12-18 09:54:45 | a worker in a hi-vis vest unloading boxes
+Frame 0400 | 2026-12-18 09:55:00 | Garage shutters closed, no activity
+Frame 0401 | 2026-12-18 09:55:15 | No movement around the garage
+Frame 0402 | 2026-12-18 09:55:30 | No movement around the garage
+Frame 0403 | 2026-12-18 09:55:45 | Garage shutters closed, no activity
+Frame 0404 | 2026-12-18 09:56:00 | the uniformed security guard at the gate booth
+Frame 0405 | 2026-12-18 09:56:15 | the uniformed security guard at the gate booth
+Frame 0406 | 2026-12-18 09:56:30 | the uniformed security guard at the gate booth
+Frame 0407 | 2026-12-18 09:56:45 | the uniformed security guard at the gate booth
+Frame 0408 | 2026-12-18 09:57:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0409 | 2026-12-18 09:57:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0410 | 2026-12-18 09:57:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0411 | 2026-12-18 09:57:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0412 | 2026-12-18 09:58:00 | No activity around the office
+Frame 0413 | 2026-12-18 09:58:15 | No activity around the office
+Frame 0414 | 2026-12-18 09:58:30 | Office block quiet, no one outside
+Frame 0415 | 2026-12-18 09:58:45 | No activity around the office
+Frame 0416 | 2026-12-18 09:59:00 | No activity along the north fence
+Frame 0417 | 2026-12-18 09:59:15 | Fence line clear, no movement
+Frame 0418 | 2026-12-18 09:59:30 | Fence line clear, no movement
+Frame 0419 | 2026-12-18 09:59:45 | No activity along the north fence
+Frame 0420 | 2026-12-18 12:00:00 | a security guard in uniform at the gate booth
+Frame 0421 | 2026-12-18 12:00:15 | a security guard in uniform at the gate booth
+Frame 0422 | 2026-12-18 12:00:30 | the uniformed security guard at the gate booth
+Frame 0423 | 2026-12-18 12:00:45 | the uniformed security guard at the gate booth
+Frame 0424 | 2026-12-18 12:01:00 | a grey Honda City sedan parked
+Frame 0425 | 2026-12-18 12:01:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0426 | 2026-12-18 12:01:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0427 | 2026-12-18 12:01:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0428 | 2026-12-18 12:02:00 | No activity around the office
+Frame 0429 | 2026-12-18 12:02:15 | Office block quiet, no one outside
+Frame 0430 | 2026-12-18 12:02:30 | No activity around the office
+Frame 0431 | 2026-12-18 12:02:45 | Office block quiet, no one outside
+Frame 0432 | 2026-12-18 12:03:00 | No activity along the north fence
+Frame 0433 | 2026-12-18 12:03:15 | Fence line clear, no movement
+Frame 0434 | 2026-12-18 12:03:30 | No activity along the north fence
+Frame 0435 | 2026-12-18 12:03:45 | No activity along the north fence
+Frame 0436 | 2026-12-18 12:04:00 | No activity at the fuel store
+Frame 0437 | 2026-12-18 12:04:15 | Fuel store locked, no one around
+Frame 0438 | 2026-12-18 12:04:30 | No activity at the fuel store
+Frame 0439 | 2026-12-18 12:04:45 | No activity at the fuel store
+Frame 0440 | 2026-12-18 12:05:00 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0441 | 2026-12-18 12:05:15 | a worker in a hi-vis vest unloading boxes
+Frame 0442 | 2026-12-18 12:05:30 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0443 | 2026-12-18 12:05:45 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0444 | 2026-12-18 12:06:00 | Garage shutters closed, no activity
+Frame 0445 | 2026-12-18 12:06:15 | Garage shutters closed, no activity
+Frame 0446 | 2026-12-18 12:06:30 | Garage shutters closed, no activity
+Frame 0447 | 2026-12-18 12:06:45 | Garage shutters closed, no activity
+Frame 0448 | 2026-12-18 12:07:00 | a security guard in uniform at the gate booth
+Frame 0449 | 2026-12-18 12:07:15 | the uniformed security guard at the gate booth
+Frame 0450 | 2026-12-18 12:07:30 | the uniformed security guard at the gate booth
+Frame 0451 | 2026-12-18 12:07:45 | the uniformed security guard at the gate booth
+Frame 0452 | 2026-12-18 12:08:00 | a grey Honda City sedan parked
+Frame 0453 | 2026-12-18 12:08:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0454 | 2026-12-18 12:08:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0455 | 2026-12-18 12:08:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0456 | 2026-12-18 12:09:00 | Office block quiet, no one outside
+Frame 0457 | 2026-12-18 12:09:15 | Office block quiet, no one outside
+Frame 0458 | 2026-12-18 12:09:30 | Office block quiet, no one outside
+Frame 0459 | 2026-12-18 12:09:45 | No activity around the office
+Frame 0460 | 2026-12-18 12:10:00 | Fence line clear, no movement
+Frame 0461 | 2026-12-18 12:10:15 | Fence line clear, no movement
+Frame 0462 | 2026-12-18 12:10:30 | Fence line clear, no movement
+Frame 0463 | 2026-12-18 12:10:45 | Fence line clear, no movement
+Frame 0464 | 2026-12-18 12:11:00 | No activity at the fuel store
+Frame 0465 | 2026-12-18 12:11:15 | Fuel store locked, no one around
+Frame 0466 | 2026-12-18 12:11:30 | Fuel store locked, no one around
+Frame 0467 | 2026-12-18 12:11:45 | No activity at the fuel store
+Frame 0468 | 2026-12-18 12:12:00 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0469 | 2026-12-18 12:12:15 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0470 | 2026-12-18 12:12:30 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0471 | 2026-12-18 12:12:45 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0472 | 2026-12-18 12:13:00 | Garage shutters closed, no activity
+Frame 0473 | 2026-12-18 12:13:15 | No movement around the garage
+Frame 0474 | 2026-12-18 12:13:30 | No movement around the garage
+Frame 0475 | 2026-12-18 12:13:45 | No movement around the garage
+Frame 0476 | 2026-12-18 12:14:00 | the uniformed security guard at the gate booth
+Frame 0477 | 2026-12-18 12:14:15 | the uniformed security guard at the gate booth
+Frame 0478 | 2026-12-18 12:14:30 | a security guard in uniform at the gate booth
+Frame 0479 | 2026-12-18 12:14:45 | the uniformed security guard at the gate booth
+Frame 0480 | 2026-12-18 12:15:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0481 | 2026-12-18 12:15:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0482 | 2026-12-18 12:15:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0483 | 2026-12-18 12:15:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0484 | 2026-12-18 12:16:00 | Office block quiet, no one outside
+Frame 0485 | 2026-12-18 12:16:15 | No activity around the office
+Frame 0486 | 2026-12-18 12:16:30 | No activity around the office
+Frame 0487 | 2026-12-18 12:16:45 | No activity around the office
+Frame 0488 | 2026-12-18 12:17:00 | Fence line clear, no movement
+Frame 0489 | 2026-12-18 12:17:15 | Fence line clear, no movement
+Frame 0490 | 2026-12-18 12:17:30 | Fence line clear, no movement
+Frame 0491 | 2026-12-18 12:17:45 | Fence line clear, no movement
+Frame 0492 | 2026-12-18 12:18:00 | Fuel store locked, no one around
+Frame 0493 | 2026-12-18 12:18:15 | Fuel store locked, no one around
+Frame 0494 | 2026-12-18 12:18:30 | No activity at the fuel store
+Frame 0495 | 2026-12-18 12:18:45 | No activity at the fuel store
+Frame 0496 | 2026-12-18 12:19:00 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0497 | 2026-12-18 12:19:15 | a worker in a hi-vis vest unloading boxes
+Frame 0498 | 2026-12-18 12:19:30 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0499 | 2026-12-18 12:19:45 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0500 | 2026-12-18 12:20:00 | Garage shutters closed, no activity
+Frame 0501 | 2026-12-18 12:20:15 | Garage shutters closed, no activity
+Frame 0502 | 2026-12-18 12:20:30 | Garage shutters closed, no activity
+Frame 0503 | 2026-12-18 12:20:45 | Garage shutters closed, no activity
+Frame 0504 | 2026-12-18 12:21:00 | a security guard in uniform at the gate booth
+Frame 0505 | 2026-12-18 12:21:15 | a security guard in uniform at the gate booth
+Frame 0506 | 2026-12-18 12:21:30 | a security guard in uniform at the gate booth
+Frame 0507 | 2026-12-18 12:21:45 | No one at the gate, barrier down
+Frame 0508 | 2026-12-18 12:22:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0509 | 2026-12-18 12:22:15 | a white Toyota Hiace van parked
+Frame 0510 | 2026-12-18 12:22:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0511 | 2026-12-18 12:22:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0512 | 2026-12-18 12:23:00 | No activity around the office
+Frame 0513 | 2026-12-18 12:23:15 | Office block quiet, no one outside
+Frame 0514 | 2026-12-18 12:23:30 | Office block quiet, no one outside
+Frame 0515 | 2026-12-18 12:23:45 | Office block quiet, no one outside
+Frame 0516 | 2026-12-18 12:24:00 | No activity along the north fence
+Frame 0517 | 2026-12-18 12:24:15 | No activity along the north fence
+Frame 0518 | 2026-12-18 12:24:30 | No activity along the north fence
+Frame 0519 | 2026-12-18 12:24:45 | No activity along the north fence
+Frame 0520 | 2026-12-18 12:25:00 | Fuel store locked, no one around
+Frame 0521 | 2026-12-18 12:25:15 | Fuel store locked, no one around
+Frame 0522 | 2026-12-18 12:25:30 | Fuel store locked, no one around
+Frame 0523 | 2026-12-18 12:25:45 | No activity at the fuel store
+Frame 0524 | 2026-12-18 12:26:00 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0525 | 2026-12-18 12:26:15 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0526 | 2026-12-18 12:26:30 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0527 | 2026-12-18 12:26:45 | a yellow forklift moving pallets; a worker in a hi-vis vest unloading boxes
+Frame 0528 | 2026-12-18 12:27:00 | a blue Ford F150 pickup truck parked by the shutter
+Frame 0529 | 2026-12-18 12:27:15 | a blue Ford F-150 pickup parked by the shutter
+Frame 0530 | 2026-12-18 12:27:30 | a blue pickup truck (Ford F150) parked by the shutter
+Frame 0531 | 2026-12-18 12:27:45 | a blue Ford F-150 pickup parked by the shutter
+Frame 0532 | 2026-12-18 12:28:00 | the uniformed security guard at the gate booth
+Frame 0533 | 2026-12-18 12:28:15 | a security guard in uniform at the gate booth
+Frame 0534 | 2026-12-18 12:28:30 | a security guard in uniform at the gate booth
+Frame 0535 | 2026-12-18 12:28:45 | the uniformed security guard at the gate booth
+Frame 0536 | 2026-12-18 12:29:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0537 | 2026-12-18 12:29:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0538 | 2026-12-18 12:29:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0539 | 2026-12-18 12:29:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0540 | 2026-12-18 12:30:00 | No activity around the office
+Frame 0541 | 2026-12-18 12:30:15 | Office block quiet, no one outside
+Frame 0542 | 2026-12-18 12:30:30 | No activity around the office
+Frame 0543 | 2026-12-18 12:30:45 | No activity around the office
+Frame 0544 | 2026-12-18 12:31:00 | No activity along the north fence
+Frame 0545 | 2026-12-18 12:31:15 | Fence line clear, no movement
+Frame 0546 | 2026-12-18 12:31:30 | Fence line clear, no movement
+Frame 0547 | 2026-12-18 12:31:45 | Fence line clear, no movement
+Frame 0548 | 2026-12-18 12:32:00 | No activity at the fuel store
+Frame 0549 | 2026-12-18 12:32:15 | No activity at the fuel store
+Frame 0550 | 2026-12-18 12:32:30 | Fuel store locked, no one around
+Frame 0551 | 2026-12-18 12:32:45 | Fuel store locked, no one around
+Frame 0552 | 2026-12-18 12:33:00 | a yellow forklift moving pallets
+Frame 0553 | 2026-12-18 12:33:15 | a yellow forklift moving pallets
+Frame 0554 | 2026-12-18 12:33:30 | a yellow forklift moving pallets
+Frame 0555 | 2026-12-18 12:33:45 | a yellow forklift moving pallets
+Frame 0556 | 2026-12-18 12:34:00 | a blue Ford F150 pickup truck parked by the shutter
+Frame 0557 | 2026-12-18 12:34:15 | a blue Ford F150 pickup truck parked by the shutter
+Frame 0558 | 2026-12-18 12:34:30 | a blue Ford F150 pickup truck parked by the shutter
+Frame 0559 | 2026-12-18 12:34:45 | a blue Ford F150 pickup truck parked by the shutter
+Frame 0560 | 2026-12-18 12:35:00 | the uniformed security guard at the gate booth
+Frame 0561 | 2026-12-18 12:35:15 | a security guard in uniform at the gate booth
+Frame 0562 | 2026-12-18 12:35:30 | a security guard in uniform at the gate booth
+Frame 0563 | 2026-12-18 12:35:45 | the uniformed security guard at the gate booth
+Frame 0564 | 2026-12-18 12:36:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a stray dog sniffing around
+Frame 0565 | 2026-12-18 12:36:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a stray dog sniffing around
+Frame 0566 | 2026-12-18 12:36:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a stray dog sniffing around
+Frame 0567 | 2026-12-18 12:36:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a stray dog sniffing around
+Frame 0568 | 2026-12-18 12:37:00 | No activity around the office
+Frame 0569 | 2026-12-18 12:37:15 | No activity around the office
+Frame 0570 | 2026-12-18 12:37:30 | Office block quiet, no one outside
+Frame 0571 | 2026-12-18 12:37:45 | No activity around the office
+Frame 0572 | 2026-12-18 12:38:00 | No activity along the north fence
+Frame 0573 | 2026-12-18 12:38:15 | Fence line clear, no movement
+Frame 0574 | 2026-12-18 12:38:30 | Fence line clear, no movement
+Frame 0575 | 2026-12-18 12:38:45 | No activity along the north fence
+Frame 0576 | 2026-12-18 12:39:00 | a worker in a hi-vis vest refuelling a jerry can
+Frame 0577 | 2026-12-18 12:39:15 | a worker in a hi-vis vest refuelling a jerry can
+Frame 0578 | 2026-12-18 12:39:30 | a worker in a hi-vis vest refuelling a jerry can
+Frame 0579 | 2026-12-18 12:39:45 | a worker in a hi-vis vest refuelling a jerry can
+Frame 0580 | 2026-12-18 12:40:00 | a yellow forklift moving pallets
+Frame 0581 | 2026-12-18 12:40:15 | a yellow forklift moving pallets
+Frame 0582 | 2026-12-18 12:40:30 | a yellow forklift moving pallets
+Frame 0583 | 2026-12-18 12:40:45 | a yellow forklift moving pallets
+Frame 0584 | 2026-12-18 12:41:00 | a blue pickup truck (Ford F150) parked by the shutter
+Frame 0585 | 2026-12-18 12:41:15 | a blue pickup truck (Ford F150) parked by the shutter
+Frame 0586 | 2026-12-18 12:41:30 | a blue pickup truck (Ford F150) parked by the shutter
+Frame 0587 | 2026-12-18 12:41:45 | a blue Ford F-150 pickup parked by the shutter
+Frame 0588 | 2026-12-18 12:42:00 | the uniformed security guard at the gate booth
+Frame 0589 | 2026-12-18 12:42:15 | the uniformed security guard at the gate booth
+Frame 0590 | 2026-12-18 12:42:30 | a security guard in uniform at the gate booth
+Frame 0591 | 2026-12-18 12:42:45 | a security guard in uniform at the gate booth
+Frame 0592 | 2026-12-18 12:43:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a stray dog sniffing around
+Frame 0593 | 2026-12-18 12:43:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a stray dog sniffing around
+Frame 0594 | 2026-12-18 12:43:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a stray dog sniffing around
+Frame 0595 | 2026-12-18 12:43:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked; a stray dog sniffing around
+Frame 0596 | 2026-12-18 12:44:00 | No activity around the office
+Frame 0597 | 2026-12-18 12:44:15 | Office block quiet, no one outside
+Frame 0598 | 2026-12-18 12:44:30 | No activity around the office
+Frame 0599 | 2026-12-18 12:44:45 | No activity around the office
+Frame 0600 | 2026-12-18 12:45:00 | No activity along the north fence
+Frame 0601 | 2026-12-18 12:45:15 | No activity along the north fence
+Frame 0602 | 2026-12-18 12:45:30 | Fence line clear, no movement
+Frame 0603 | 2026-12-18 12:45:45 | Fence line clear, no movement
+Frame 0604 | 2026-12-18 12:46:00 | a worker in a hi-vis vest refuelling a jerry can
+Frame 0605 | 2026-12-18 12:46:15 | Fuel store locked, no one around
+Frame 0606 | 2026-12-18 12:46:30 | a worker in a hi-vis vest refuelling a jerry can
+Frame 0607 | 2026-12-18 12:46:45 | a worker in a hi-vis vest refuelling a jerry can
+Frame 0608 | 2026-12-18 12:47:00 | a yellow forklift moving pallets
+Frame 0609 | 2026-12-18 12:47:15 | a yellow forklift moving pallets
+Frame 0610 | 2026-12-18 12:47:30 | a yellow forklift moving pallets
+Frame 0611 | 2026-12-18 12:47:45 | a yellow forklift moving pallets
+Frame 0612 | 2026-12-18 12:48:00 | a blue Ford F-150 pickup parked by the shutter
+Frame 0613 | 2026-12-18 12:48:15 | No movement around the garage
+Frame 0614 | 2026-12-18 12:48:30 | a blue Ford F-150 pickup parked by the shutter
+Frame 0615 | 2026-12-18 12:48:45 | a blue pickup truck (Ford F150) parked by the shutter
+Frame 0616 | 2026-12-18 12:49:00 | a security guard in uniform at the gate booth
+Frame 0617 | 2026-12-18 12:49:15 | a security guard in uniform at the gate booth
+Frame 0618 | 2026-12-18 12:49:30 | the uniformed security guard at the gate booth
+Frame 0619 | 2026-12-18 12:49:45 | the uniformed security guard at the gate booth
+Frame 0620 | 2026-12-18 12:50:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0621 | 2026-12-18 12:50:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0622 | 2026-12-18 12:50:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0623 | 2026-12-18 12:50:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0624 | 2026-12-18 12:51:00 | Office block quiet, no one outside
+Frame 0625 | 2026-12-18 12:51:15 | Office block quiet, no one outside
+Frame 0626 | 2026-12-18 12:51:30 | Office block quiet, no one outside
+Frame 0627 | 2026-12-18 12:51:45 | Office block quiet, no one outside
+Frame 0628 | 2026-12-18 12:52:00 | No activity along the north fence
+Frame 0629 | 2026-12-18 12:52:15 | Fence line clear, no movement
+Frame 0630 | 2026-12-18 12:52:30 | No activity along the north fence
+Frame 0631 | 2026-12-18 12:52:45 | No activity along the north fence
+Frame 0632 | 2026-12-18 12:53:00 | No activity at the fuel store
+Frame 0633 | 2026-12-18 12:53:15 | No activity at the fuel store
+Frame 0634 | 2026-12-18 12:53:30 | No activity at the fuel store
+Frame 0635 | 2026-12-18 12:53:45 | No activity at the fuel store
+Frame 0636 | 2026-12-18 12:54:00 | a yellow forklift moving pallets
+Frame 0637 | 2026-12-18 12:54:15 | a yellow forklift moving pallets
+Frame 0638 | 2026-12-18 12:54:30 | a yellow forklift moving pallets
+Frame 0639 | 2026-12-18 12:54:45 | a yellow forklift moving pallets
+Frame 0640 | 2026-12-18 12:55:00 | Garage shutters closed, no activity
+Frame 0641 | 2026-12-18 12:55:15 | Garage shutters closed, no activity
+Frame 0642 | 2026-12-18 12:55:30 | Garage shutters closed, no activity
+Frame 0643 | 2026-12-18 12:55:45 | No movement around the garage
+Frame 0644 | 2026-12-18 12:56:00 | a security guard in uniform at the gate booth
+Frame 0645 | 2026-12-18 12:56:15 | the uniformed security guard at the gate booth
+Frame 0646 | 2026-12-18 12:56:30 | the uniformed security guard at the gate booth
+Frame 0647 | 2026-12-18 12:56:45 | a security guard in uniform at the gate booth
+Frame 0648 | 2026-12-18 12:57:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0649 | 2026-12-18 12:57:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0650 | 2026-12-18 12:57:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0651 | 2026-12-18 12:57:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0652 | 2026-12-18 12:58:00 | No activity around the office
+Frame 0653 | 2026-12-18 12:58:15 | No activity around the office
+Frame 0654 | 2026-12-18 12:58:30 | No activity around the office
+Frame 0655 | 2026-12-18 12:58:45 | No activity around the office
+Frame 0656 | 2026-12-18 12:59:00 | No activity along the north fence
+Frame 0657 | 2026-12-18 12:59:15 | Fence line clear, no movement
+Frame 0658 | 2026-12-18 12:59:30 | Fence line clear, no movement
+Frame 0659 | 2026-12-18 12:59:45 | No activity along the north fence
+Frame 0660 | 2026-12-18 17:00:00 | the uniformed security guard at the gate booth
+Frame 0661 | 2026-12-18 17:00:15 | the uniformed security guard at the gate booth
+Frame 0662 | 2026-12-18 17:00:30 | a security guard in uniform at the gate booth
+Frame 0663 | 2026-12-18 17:00:45 | the uniformed security guard at the gate booth
+Frame 0664 | 2026-12-18 17:01:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0665 | 2026-12-18 17:01:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0666 | 2026-12-18 17:01:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0667 | 2026-12-18 17:01:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0668 | 2026-12-18 17:02:00 | Office block quiet, no one outside
+Frame 0669 | 2026-12-18 17:02:15 | Office block quiet, no one outside
+Frame 0670 | 2026-12-18 17:02:30 | Office block quiet, no one outside
+Frame 0671 | 2026-12-18 17:02:45 | Office block quiet, no one outside
+Frame 0672 | 2026-12-18 17:03:00 | Fence line clear, no movement
+Frame 0673 | 2026-12-18 17:03:15 | Fence line clear, no movement
+Frame 0674 | 2026-12-18 17:03:30 | No activity along the north fence
+Frame 0675 | 2026-12-18 17:03:45 | Fence line clear, no movement
+Frame 0676 | 2026-12-18 17:04:00 | Fuel store locked, no one around
+Frame 0677 | 2026-12-18 17:04:15 | No activity at the fuel store
+Frame 0678 | 2026-12-18 17:04:30 | No activity at the fuel store
+Frame 0679 | 2026-12-18 17:04:45 | Fuel store locked, no one around
+Frame 0680 | 2026-12-18 17:05:00 | No activity at the loading dock
+Frame 0681 | 2026-12-18 17:05:15 | Loading bays empty, no movement
+Frame 0682 | 2026-12-18 17:05:30 | Loading bays empty, no movement
+Frame 0683 | 2026-12-18 17:05:45 | Loading bays empty, no movement
+Frame 0684 | 2026-12-18 17:06:00 | Garage shutters closed, no activity
+Frame 0685 | 2026-12-18 17:06:15 | Garage shutters closed, no activity
+Frame 0686 | 2026-12-18 17:06:30 | No movement around the garage
+Frame 0687 | 2026-12-18 17:06:45 | Garage shutters closed, no activity
+Frame 0688 | 2026-12-18 17:07:00 | a security guard in uniform at the gate booth
+Frame 0689 | 2026-12-18 17:07:15 | the uniformed security guard at the gate booth
+Frame 0690 | 2026-12-18 17:07:30 | a security guard in uniform at the gate booth
+Frame 0691 | 2026-12-18 17:07:45 | the uniformed security guard at the gate booth
+Frame 0692 | 2026-12-18 17:08:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0693 | 2026-12-18 17:08:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0694 | 2026-12-18 17:08:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0695 | 2026-12-18 17:08:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0696 | 2026-12-18 17:09:00 | No activity around the office
+Frame 0697 | 2026-12-18 17:09:15 | Office block quiet, no one outside
+Frame 0698 | 2026-12-18 17:09:30 | No activity around the office
+Frame 0699 | 2026-12-18 17:09:45 | Office block quiet, no one outside
+Frame 0700 | 2026-12-18 17:10:00 | No activity along the north fence
+Frame 0701 | 2026-12-18 17:10:15 | Fence line clear, no movement
+Frame 0702 | 2026-12-18 17:10:30 | Fence line clear, no movement
+Frame 0703 | 2026-12-18 17:10:45 | Fence line clear, no movement
+Frame 0704 | 2026-12-18 17:11:00 | No activity at the fuel store
+Frame 0705 | 2026-12-18 17:11:15 | No activity at the fuel store
+Frame 0706 | 2026-12-18 17:11:30 | No activity at the fuel store
+Frame 0707 | 2026-12-18 17:11:45 | Fuel store locked, no one around
+Frame 0708 | 2026-12-18 17:12:00 | Loading bays empty, no movement
+Frame 0709 | 2026-12-18 17:12:15 | Loading bays empty, no movement
+Frame 0710 | 2026-12-18 17:12:30 | Loading bays empty, no movement
+Frame 0711 | 2026-12-18 17:12:45 | Loading bays empty, no movement
+Frame 0712 | 2026-12-18 17:13:00 | Garage shutters closed, no activity
+Frame 0713 | 2026-12-18 17:13:15 | Garage shutters closed, no activity
+Frame 0714 | 2026-12-18 17:13:30 | Garage shutters closed, no activity
+Frame 0715 | 2026-12-18 17:13:45 | No movement around the garage
+Frame 0716 | 2026-12-18 17:14:00 | a security guard in uniform at the gate booth
+Frame 0717 | 2026-12-18 17:14:15 | a security guard in uniform at the gate booth
+Frame 0718 | 2026-12-18 17:14:30 | Gate area empty
+Frame 0719 | 2026-12-18 17:14:45 | a security guard in uniform at the gate booth
+Frame 0720 | 2026-12-18 17:15:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0721 | 2026-12-18 17:15:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0722 | 2026-12-18 17:15:30 | a grey Honda City sedan parked
+Frame 0723 | 2026-12-18 17:15:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0724 | 2026-12-18 17:16:00 | No activity around the office
+Frame 0725 | 2026-12-18 17:16:15 | Office block quiet, no one outside
+Frame 0726 | 2026-12-18 17:16:30 | No activity around the office
+Frame 0727 | 2026-12-18 17:16:45 | No activity around the office
+Frame 0728 | 2026-12-18 17:17:00 | No activity along the north fence
+Frame 0729 | 2026-12-18 17:17:15 | No activity along the north fence
+Frame 0730 | 2026-12-18 17:17:30 | Fence line clear, no movement
+Frame 0731 | 2026-12-18 17:17:45 | Fence line clear, no movement
+Frame 0732 | 2026-12-18 17:18:00 | No activity at the fuel store
+Frame 0733 | 2026-12-18 17:18:15 | No activity at the fuel store
+Frame 0734 | 2026-12-18 17:18:30 | Fuel store locked, no one around
+Frame 0735 | 2026-12-18 17:18:45 | No activity at the fuel store
+Frame 0736 | 2026-12-18 17:19:00 | No activity at the loading dock
+Frame 0737 | 2026-12-18 17:19:15 | Loading bays empty, no movement
+Frame 0738 | 2026-12-18 17:19:30 | No activity at the loading dock
+Frame 0739 | 2026-12-18 17:19:45 | Loading bays empty, no movement
+Frame 0740 | 2026-12-18 17:20:00 | grey smoke rising from the garage roof
+Frame 0741 | 2026-12-18 17:20:15 | thick grey smoke rising from the garage roof
+Frame 0742 | 2026-12-18 17:20:30 | thick grey smoke rising from the garage roof
+Frame 0743 | 2026-12-18 17:20:45 | grey smoke rising from the garage roof
+Frame 0744 | 2026-12-18 17:21:00 | the uniformed security guard at the gate booth
+Frame 0745 | 2026-12-18 17:21:15 | a security guard in uniform at the gate booth
+Frame 0746 | 2026-12-18 17:21:30 | Gate area empty
+Frame 0747 | 2026-12-18 17:21:45 | the uniformed security guard at the gate booth
+Frame 0748 | 2026-12-18 17:22:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0749 | 2026-12-18 17:22:15 | a white Toyota Hiace van parked
+Frame 0750 | 2026-12-18 17:22:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0751 | 2026-12-18 17:22:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0752 | 2026-12-18 17:23:00 | No activity around the office
+Frame 0753 | 2026-12-18 17:23:15 | No activity around the office
+Frame 0754 | 2026-12-18 17:23:30 | Office block quiet, no one outside
+Frame 0755 | 2026-12-18 17:23:45 | Office block quiet, no one outside
+Frame 0756 | 2026-12-18 17:24:00 | No activity along the north fence
+Frame 0757 | 2026-12-18 17:24:15 | Fence line clear, no movement
+Frame 0758 | 2026-12-18 17:24:30 | Fence line clear, no movement
+Frame 0759 | 2026-12-18 17:24:45 | Fence line clear, no movement
+Frame 0760 | 2026-12-18 17:25:00 | No activity at the fuel store
+Frame 0761 | 2026-12-18 17:25:15 | No activity at the fuel store
+Frame 0762 | 2026-12-18 17:25:30 | Fuel store locked, no one around
+Frame 0763 | 2026-12-18 17:25:45 | Fuel store locked, no one around
+Frame 0764 | 2026-12-18 17:26:00 | Loading bays empty, no movement
+Frame 0765 | 2026-12-18 17:26:15 | No activity at the loading dock
+Frame 0766 | 2026-12-18 17:26:30 | No activity at the loading dock
+Frame 0767 | 2026-12-18 17:26:45 | Loading bays empty, no movement
+Frame 0768 | 2026-12-18 17:27:00 | thick grey smoke rising from the garage roof
+Frame 0769 | 2026-12-18 17:27:15 | thick grey smoke rising from the garage roof
+Frame 0770 | 2026-12-18 17:27:30 | grey smoke rising from the garage roof
+Frame 0771 | 2026-12-18 17:27:45 | thick grey smoke rising from the garage roof
+Frame 0772 | 2026-12-18 17:28:00 | the uniformed security guard at the gate booth
+Frame 0773 | 2026-12-18 17:28:15 | the uniformed security guard at the gate booth
+Frame 0774 | 2026-12-18 17:28:30 | the uniformed security guard at the gate booth
+Frame 0775 | 2026-12-18 17:28:45 | the uniformed security guard at the gate booth
+Frame 0776 | 2026-12-18 17:29:00 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0777 | 2026-12-18 17:29:15 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0778 | 2026-12-18 17:29:30 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0779 | 2026-12-18 17:29:45 | a white Toyota Hiace van parked; a grey Honda City sedan parked
+Frame 0780 | 2026-12-18 17:30:00 | Office block quiet, no one outside
+Frame 0781 | 2026-12-18 17:30:15 | Office block quiet, no one outside
+Frame 0782 | 2026-12-18 17:30:30 | No activity around the office
+Frame 0783 | 2026-12-18 17:30:45 | Office block quiet, no one outside
+Frame 0784 | 2026-12-18 17:31:00 | No activity along the north fence
+Frame 0785 | 2026-12-18 17:31:15 | Fence line clear, no movement
+Frame 0786 | 2026-12-18 17:31:30 | Fence line clear, no movement
+Frame 0787 | 2026-12-18 17:31:45 | No activity along the north fence
+Frame 0788 | 2026-12-18 17:32:00 | No activity at the fuel store
+Frame 0789 | 2026-12-18 17:32:15 | Fuel store locked, no one around
+Frame 0790 | 2026-12-18 17:32:30 | Fuel store locked, no one around
+Frame 0791 | 2026-12-18 17:32:45 | Fuel store locked, no one around
+Frame 0792 | 2026-12-18 17:33:00 | No activity at the loading dock
+Frame 0793 | 2026-12-18 17:33:15 | No activity at the loading dock
+Frame 0794 | 2026-12-18 17:33:30 | No activity at the loading dock
+Frame 0795 | 2026-12-18 17:33:45 | Loading bays empty, no movement
+Frame 0796 | 2026-12-18 17:34:00 | grey smoke rising from the garage roof
+Frame 0797 | 2026-12-18 17:34:15 | thick grey smoke rising from the garage roof
+Frame 0798 | 2026-12-18 17:34:30 | grey smoke rising from the garage roof
+Frame 0799 | 2026-12-18 17:34:45 | grey smoke rising from the garage roof
+Frame 0800 | 2026-12-18 17:35:00 | a security guard in uniform at the gate booth
+Frame 0801 | 2026-12-18 17:35:15 | the uniformed security guard at the gate booth
+Frame 0802 | 2026-12-18 17:35:30 | the uniformed security guard at the gate booth
+Frame 0803 | 2026-12-18 17:35:45 | a security guard in uniform at the gate booth
+Frame 0804 | 2026-12-18 17:36:00 | a grey Honda City sedan parked
+Frame 0805 | 2026-12-18 17:36:15 | a grey Honda City sedan parked
+Frame 0806 | 2026-12-18 17:36:30 | a grey Honda City sedan parked
+Frame 0807 | 2026-12-18 17:36:45 | a grey Honda City sedan parked
+Frame 0808 | 2026-12-18 17:37:00 | No activity around the office
+Frame 0809 | 2026-12-18 17:37:15 | No activity around the office
+Frame 0810 | 2026-12-18 17:37:30 | Office block quiet, no one outside
+Frame 0811 | 2026-12-18 17:37:45 | No activity around the office
+Frame 0812 | 2026-12-18 17:38:00 | Fence line clear, no movement
+Frame 0813 | 2026-12-18 17:38:15 | Fence line clear, no movement
+Frame 0814 | 2026-12-18 17:38:30 | No activity along the north fence
+Frame 0815 | 2026-12-18 17:38:45 | No activity along the north fence
+Frame 0816 | 2026-12-18 17:39:00 | Fuel store locked, no one around
+Frame 0817 | 2026-12-18 17:39:15 | No activity at the fuel store
+Frame 0818 | 2026-12-18 17:39:30 | No activity at the fuel store
+Frame 0819 | 2026-12-18 17:39:45 | No activity at the fuel store
+Frame 0820 | 2026-12-18 17:40:00 | No activity at the loading dock
+Frame 0821 | 2026-12-18 17:40:15 | Loading bays empty, no movement
+Frame 0822 | 2026-12-18 17:40:30 | No activity at the loading dock
+Frame 0823 | 2026-12-18 17:40:45 | No activity at the loading dock
+Frame 0824 | 2026-12-18 17:41:00 | grey smoke rising from the garage roof
+Frame 0825 | 2026-12-18 17:41:15 | grey smoke rising from the garage roof
+Frame 0826 | 2026-12-18 17:41:30 | thick grey smoke rising from the garage roof
+Frame 0827 | 2026-12-18 17:41:45 | grey smoke rising from the garage roof
+Frame 0828 | 2026-12-18 17:42:00 | a security guard in uniform at the gate booth
+Frame 0829 | 2026-12-18 17:42:15 | a security guard in uniform at the gate booth
+Frame 0830 | 2026-12-18 17:42:30 | the uniformed security guard at the gate booth
+Frame 0831 | 2026-12-18 17:42:45 | a security guard in uniform at the gate booth
+Frame 0832 | 2026-12-18 17:43:00 | a grey Honda City sedan parked
+Frame 0833 | 2026-12-18 17:43:15 | a grey Honda City sedan parked
+Frame 0834 | 2026-12-18 17:43:30 | a grey Honda City sedan parked
+Frame 0835 | 2026-12-18 17:43:45 | a grey Honda City sedan parked
+Frame 0836 | 2026-12-18 17:44:00 | Office block quiet, no one outside
+Frame 0837 | 2026-12-18 17:44:15 | No activity around the office
+Frame 0838 | 2026-12-18 17:44:30 | No activity around the office
+Frame 0839 | 2026-12-18 17:44:45 | No activity around the office
+Frame 0840 | 2026-12-18 21:00:00 | Gate area empty
+Frame 0841 | 2026-12-18 21:00:15 | No one at the gate, barrier down
+Frame 0842 | 2026-12-18 21:00:30 | Gate area empty
+Frame 0843 | 2026-12-18 21:00:45 | Main gate closed, no activity
+Frame 0844 | 2026-12-18 21:01:00 | No activity in the parking lot
+Frame 0845 | 2026-12-18 21:01:15 | Parking area quiet, no movement
+Frame 0846 | 2026-12-18 21:01:30 | No activity in the parking lot
+Frame 0847 | 2026-12-18 21:01:45 | Parking area quiet, no movement
+Frame 0848 | 2026-12-18 21:02:00 | a security guard in uniform doing rounds by the office
+Frame 0849 | 2026-12-18 21:02:15 | the uniformed security guard doing rounds by the office
+Frame 0850 | 2026-12-18 21:02:30 | a security guard in uniform doing rounds by the office
+Frame 0851 | 2026-12-18 21:02:45 | the uniformed security guard doing rounds by the office
+Frame 0852 | 2026-12-18 21:03:00 | Fence line clear, no movement
+Frame 0853 | 2026-12-18 21:03:15 | No activity along the north fence
+Frame 0854 | 2026-12-18 21:03:30 | Fence line clear, no movement
+Frame 0855 | 2026-12-18 21:03:45 | Fence line clear, no movement
+Frame 0856 | 2026-12-18 21:04:00 | No activity at the fuel store
+Frame 0857 | 2026-12-18 21:04:15 | Fuel store locked, no one around
+Frame 0858 | 2026-12-18 21:04:30 | No activity at the fuel store
+Frame 0859 | 2026-12-18 21:04:45 | Fuel store locked, no one around
+Frame 0860 | 2026-12-18 21:05:00 | No activity at the loading dock
+Frame 0861 | 2026-12-18 21:05:15 | No activity at the loading dock
+Frame 0862 | 2026-12-18 21:05:30 | No activity at the loading dock
+Frame 0863 | 2026-12-18 21:05:45 | No activity at the loading dock
+Frame 0864 | 2026-12-18 21:06:00 | No movement around the garage
+Frame 0865 | 2026-12-18 21:06:15 | No movement around the garage
+Frame 0866 | 2026-12-18 21:06:30 | Garage shutters closed, no activity
+Frame 0867 | 2026-12-18 21:06:45 | No movement around the garage
+Frame 0868 | 2026-12-18 21:07:00 | No one at the gate, barrier down
+Frame 0869 | 2026-12-18 21:07:15 | Main gate closed, no activity
+Frame 0870 | 2026-12-18 21:07:30 | Gate area empty
+Frame 0871 | 2026-12-18 21:07:45 | Gate area empty
+Frame 0872 | 2026-12-18 21:08:00 | No activity in the parking lot
+Frame 0873 | 2026-12-18 21:08:15 | Parking area quiet, no movement
+Frame 0874 | 2026-12-18 21:08:30 | No activity in the parking lot
+Frame 0875 | 2026-12-18 21:08:45 | Parking area quiet, no movement
+Frame 0876 | 2026-12-18 21:09:00 | a security guard in uniform doing rounds by the office
+Frame 0877 | 2026-12-18 21:09:15 | a security guard in uniform doing rounds by the office
+Frame 0878 | 2026-12-18 21:09:30 | No activity around the office
+Frame 0879 | 2026-12-18 21:09:45 | the uniformed security guard doing rounds by the office
+Frame 0880 | 2026-12-18 21:10:00 | Fence line clear, no movement
+Frame 0881 | 2026-12-18 21:10:15 | Fence line clear, no movement
+Frame 0882 | 2026-12-18 21:10:30 | No activity along the north fence
+Frame 0883 | 2026-12-18 21:10:45 | No activity along the north fence
+Frame 0884 | 2026-12-18 21:11:00 | No activity at the fuel store
+Frame 0885 | 2026-12-18 21:11:15 | No activity at the fuel store
+Frame 0886 | 2026-12-18 21:11:30 | No activity at the fuel store
+Frame 0887 | 2026-12-18 21:11:45 | Fuel store locked, no one around
+Frame 0888 | 2026-12-18 21:12:00 | No activity at the loading dock
+Frame 0889 | 2026-12-18 21:12:15 | No activity at the loading dock
+Frame 0890 | 2026-12-18 21:12:30 | Loading bays empty, no movement
+Frame 0891 | 2026-12-18 21:12:45 | No activity at the loading dock
+Frame 0892 | 2026-12-18 21:13:00 | Garage shutters closed, no activity
+Frame 0893 | 2026-12-18 21:13:15 | Garage shutters closed, no activity
+Frame 0894 | 2026-12-18 21:13:30 | No movement around the garage
+Frame 0895 | 2026-12-18 21:13:45 | No movement around the garage
+Frame 0896 | 2026-12-18 21:14:00 | the main gate left open, no one around
+Frame 0897 | 2026-12-18 21:14:15 | the main gate left open, no one around
+Frame 0898 | 2026-12-18 21:14:30 | the main gate left open, no one around
+Frame 0899 | 2026-12-18 21:14:45 | the main gate left open, no one around
+Frame 0900 | 2026-12-18 21:15:00 | Parking area quiet, no movement
+Frame 0901 | 2026-12-18 21:15:15 | No activity in the parking lot
+Frame 0902 | 2026-12-18 21:15:30 | Parking area quiet, no movement
+Frame 0903 | 2026-12-18 21:15:45 | Parking area quiet, no movement
+Frame 0904 | 2026-12-18 21:16:00 | the uniformed security guard doing rounds by the office
+Frame 0905 | 2026-12-18 21:16:15 | the uniformed security guard doing rounds by the office
+Frame 0906 | 2026-12-18 21:16:30 | the uniformed security guard doing rounds by the office
+Frame 0907 | 2026-12-18 21:16:45 | the uniformed security guard doing rounds by the office
+Frame 0908 | 2026-12-18 21:17:00 | No activity along the north fence
+Frame 0909 | 2026-12-18 21:17:15 | No activity along the north fence
+Frame 0910 | 2026-12-18 21:17:30 | Fence line clear, no movement
+Frame 0911 | 2026-12-18 21:17:45 | Fence line clear, no movement
+Frame 0912 | 2026-12-18 21:18:00 | No activity at the fuel store
+Frame 0913 | 2026-12-18 21:18:15 | Fuel store locked, no one around
+Frame 0914 | 2026-12-18 21:18:30 | Fuel store locked, no one around
+Frame 0915 | 2026-12-18 21:18:45 | Fuel store locked, no one around
+Frame 0916 | 2026-12-18 21:19:00 | No activity at the loading dock
+Frame 0917 | 2026-12-18 21:19:15 | Loading bays empty, no movement
+Frame 0918 | 2026-12-18 21:19:30 | Loading bays empty, no movement
+Frame 0919 | 2026-12-18 21:19:45 | Loading bays empty, no movement
+Frame 0920 | 2026-12-18 21:20:00 | No movement around the garage
+Frame 0921 | 2026-12-18 21:20:15 | No movement around the garage
+Frame 0922 | 2026-12-18 21:20:30 | No movement around the garage
+Frame 0923 | 2026-12-18 21:20:45 | No movement around the garage
+Frame 0924 | 2026-12-18 21:21:00 | the main gate left open, no one around
+Frame 0925 | 2026-12-18 21:21:15 | the main gate left open, no one around
+Frame 0926 | 2026-12-18 21:21:30 | the main gate left open, no one around
+Frame 0927 | 2026-12-18 21:21:45 | the main gate left open, no one around
+Frame 0928 | 2026-12-18 21:22:00 | Parking area quiet, no movement
+Frame 0929 | 2026-12-18 21:22:15 | No activity in the parking lot
+Frame 0930 | 2026-12-18 21:22:30 | Parking area quiet, no movement
+Frame 0931 | 2026-12-18 21:22:45 | No activity in the parking lot
+Frame 0932 | 2026-12-18 21:23:00 | the uniformed security guard doing rounds by the office
+Frame 0933 | 2026-12-18 21:23:15 | the uniformed security guard doing rounds by the office
+Frame 0934 | 2026-12-18 21:23:30 | the uniformed security guard doing rounds by the office
+Frame 0935 | 2026-12-18 21:23:45 | a security guard in uniform doing rounds by the office
+Frame 0936 | 2026-12-18 21:24:00 | Fence line clear, no movement
+Frame 0937 | 2026-12-18 21:24:15 | Fence line clear, no movement
+Frame 0938 | 2026-12-18 21:24:30 | No activity along the north fence
+Frame 0939 | 2026-12-18 21:24:45 | Fence line clear, no movement
+Frame 0940 | 2026-12-18 21:25:00 | No activity at the fuel store
+Frame 0941 | 2026-12-18 21:25:15 | No activity at the fuel store
+Frame 0942 | 2026-12-18 21:25:30 | Fuel store locked, no one around
+Frame 0943 | 2026-12-18 21:25:45 | Fuel store locked, no one around
+Frame 0944 | 2026-12-18 21:26:00 | No activity at the loading dock
+Frame 0945 | 2026-12-18 21:26:15 | No activity at the loading dock
+Frame 0946 | 2026-12-18 21:26:30 | No activity at the loading dock
+Frame 0947 | 2026-12-18 21:26:45 | No activity at the loading dock
+Frame 0948 | 2026-12-18 21:27:00 | Garage shutters closed, no activity
+Frame 0949 | 2026-12-18 21:27:15 | Garage shutters closed, no activity
+Frame 0950 | 2026-12-18 21:27:30 | Garage shutters closed, no activity
+Frame 0951 | 2026-12-18 21:27:45 | No movement around the garage
+Frame 0952 | 2026-12-18 21:28:00 | the main gate left open, no one around
+Frame 0953 | 2026-12-18 21:28:15 | the main gate left open, no one around
+Frame 0954 | 2026-12-18 21:28:30 | the main gate left open, no one around
+Frame 0955 | 2026-12-18 21:28:45 | the main gate left open, no one around
+Frame 0956 | 2026-12-18 21:29:00 | No activity in the parking lot
+Frame 0957 | 2026-12-18 21:29:15 | No activity in the parking lot
+Frame 0958 | 2026-12-18 21:29:30 | No activity in the parking lot
+Frame 0959 | 2026-12-18 21:29:45 | No activity in the parking lot
+Frame 0960 | 2026-12-18 21:30:00 | a security guard in uniform doing rounds by the office
+Frame 0961 | 2026-12-18 21:30:15 | the uniformed security guard doing rounds by the office
+Frame 0962 | 2026-12-18 21:30:30 | the uniformed security guard doing rounds by the office
+Frame 0963 | 2026-12-18 21:30:45 | a security guard in uniform doing rounds by the office
+Frame 0964 | 2026-12-18 21:31:00 | No activity along the north fence
+Frame 0965 | 2026-12-18 21:31:15 | No activity along the north fence
+Frame 0966 | 2026-12-18 21:31:30 | Fence line clear, no movement
+Frame 0967 | 2026-12-18 21:31:45 | Fence line clear, no movement
+Frame 0968 | 2026-12-18 21:32:00 | No activity at the fuel store
+Frame 0969 | 2026-12-18 21:32:15 | No activity at the fuel store
+Frame 0970 | 2026-12-18 21:32:30 | Fuel store locked, no one around
+Frame 0971 | 2026-12-18 21:32:45 | Fuel store locked, no one around
+Frame 0972 | 2026-12-18 21:33:00 | Loading bays empty, no movement
+Frame 0973 | 2026-12-18 21:33:15 | No activity at the loading dock
+Frame 0974 | 2026-12-18 21:33:30 | Loading bays empty, no movement
+Frame 0975 | 2026-12-18 21:33:45 | No activity at the loading dock
+Frame 0976 | 2026-12-18 21:34:00 | Garage shutters closed, no activity
+Frame 0977 | 2026-12-18 21:34:15 | Garage shutters closed, no activity
+Frame 0978 | 2026-12-18 21:34:30 | No movement around the garage
+Frame 0979 | 2026-12-18 21:34:45 | Garage shutters closed, no activity
+Frame 0980 | 2026-12-18 21:35:00 | the main gate left open, no one around
+Frame 0981 | 2026-12-18 21:35:15 | the main gate left open, no one around
+Frame 0982 | 2026-12-18 21:35:30 | the main gate left open, no one around
+Frame 0983 | 2026-12-18 21:35:45 | the main gate left open, no one around
+Frame 0984 | 2026-12-18 21:36:00 | Parking area quiet, no movement
+Frame 0985 | 2026-12-18 21:36:15 | Parking area quiet, no movement
+Frame 0986 | 2026-12-18 21:36:30 | No activity in the parking lot
+Frame 0987 | 2026-12-18 21:36:45 | No activity in the parking lot
+Frame 0988 | 2026-12-18 21:37:00 | the uniformed security guard doing rounds by the office
+Frame 0989 | 2026-12-18 21:37:15 | a security guard in uniform doing rounds by the office
+Frame 0990 | 2026-12-18 21:37:30 | a security guard in uniform doing rounds by the office
+Frame 0991 | 2026-12-18 21:37:45 | the uniformed security guard doing rounds by the office
+Frame 0992 | 2026-12-18 21:38:00 | No activity along the north fence
+Frame 0993 | 2026-12-18 21:38:15 | Fence line clear, no movement
+Frame 0994 | 2026-12-18 21:38:30 | Fence line clear, no movement
+Frame 0995 | 2026-12-18 21:38:45 | Fence line clear, no movement
+Frame 0996 | 2026-12-18 21:39:00 | Fuel store locked, no one around
+Frame 0997 | 2026-12-18 21:39:15 | Fuel store locked, no one around
+Frame 0998 | 2026-12-18 21:39:30 | Fuel store locked, no one around
+Frame 0999 | 2026-12-18 21:39:45 | Fuel store locked, no one around
+Frame 1000 | 2026-12-18 21:40:00 | Loading bays empty, no movement
+Frame 1001 | 2026-12-18 21:40:15 | No activity at the loading dock
+Frame 1002 | 2026-12-18 21:40:30 | No activity at the loading dock
+Frame 1003 | 2026-12-18 21:40:45 | No activity at the loading dock
+Frame 1004 | 2026-12-18 21:41:00 | Garage shutters closed, no activity
+Frame 1005 | 2026-12-18 21:41:15 | Garage shutters closed, no activity
+Frame 1006 | 2026-12-18 21:41:30 | No movement around the garage
+Frame 1007 | 2026-12-18 21:41:45 | No movement around the garage
+Frame 1008 | 2026-12-18 21:42:00 | the main gate left open, no one around
+Frame 1009 | 2026-12-18 21:42:15 | the main gate left open, no one around
+Frame 1010 | 2026-12-18 21:42:30 | the main gate left open, no one around
+Frame 1011 | 2026-12-18 21:42:45 | the main gate left open, no one around
+Frame 1012 | 2026-12-18 21:43:00 | No activity in the parking lot
+Frame 1013 | 2026-12-18 21:43:15 | No activity in the parking lot
+Frame 1014 | 2026-12-18 21:43:30 | Parking area quiet, no movement
+Frame 1015 | 2026-12-18 21:43:45 | Parking area quiet, no movement
+Frame 1016 | 2026-12-18 21:44:00 | the uniformed security guard doing rounds by the office
+Frame 1017 | 2026-12-18 21:44:15 | a security guard in uniform doing rounds by the office
+Frame 1018 | 2026-12-18 21:44:30 | a security guard in uniform doing rounds by the office
+Frame 1019 | 2026-12-18 21:44:45 | a security guard in uniform doing rounds by the office
+Frame 1020 | 2026-12-18 23:45:00 | Gate area empty
+Frame 1021 | 2026-12-18 23:45:15 | Gate area empty
+Frame 1022 | 2026-12-18 23:45:30 | Gate area empty
+Frame 1023 | 2026-12-18 23:45:45 | No one at the gate, barrier down
+Frame 1024 | 2026-12-18 23:46:00 | No activity in the parking lot
+Frame 1025 | 2026-12-18 23:46:15 | Parking area quiet, no movement
+Frame 1026 | 2026-12-18 23:46:30 | Parking area quiet, no movement
+Frame 1027 | 2026-12-18 23:46:45 | No activity in the parking lot
+Frame 1028 | 2026-12-18 23:47:00 | the uniformed security guard doing rounds by the office
+Frame 1029 | 2026-12-18 23:47:15 | the uniformed security guard doing rounds by the office
+Frame 1030 | 2026-12-18 23:47:30 | a security guard in uniform doing rounds by the office
+Frame 1031 | 2026-12-18 23:47:45 | a security guard in uniform doing rounds by the office
+Frame 1032 | 2026-12-18 23:48:00 | Fence line clear, no movement
+Frame 1033 | 2026-12-18 23:48:15 | No activity along the north fence
+Frame 1034 | 2026-12-18 23:48:30 | No activity along the north fence
+Frame 1035 | 2026-12-18 23:48:45 | Fence line clear, no movement
+Frame 1036 | 2026-12-18 23:49:00 | Fuel store locked, no one around
+Frame 1037 | 2026-12-18 23:49:15 | Fuel store locked, no one around
+Frame 1038 | 2026-12-18 23:49:30 | No activity at the fuel store
+Frame 1039 | 2026-12-18 23:49:45 | No activity at the fuel store
+Frame 1040 | 2026-12-18 23:50:00 | No activity at the loading dock
+Frame 1041 | 2026-12-18 23:50:15 | Loading bays empty, no movement
+Frame 1042 | 2026-12-18 23:50:30 | No activity at the loading dock
+Frame 1043 | 2026-12-18 23:50:45 | No activity at the loading dock
+Frame 1044 | 2026-12-18 23:51:00 | No movement around the garage
+Frame 1045 | 2026-12-18 23:51:15 | No movement around the garage
+Frame 1046 | 2026-12-18 23:51:30 | No movement around the garage
+Frame 1047 | 2026-12-18 23:51:45 | No movement around the garage
+Frame 1048 | 2026-12-18 23:52:00 | No one at the gate, barrier down
+Frame 1049 | 2026-12-18 23:52:15 | No one at the gate, barrier down
+Frame 1050 | 2026-12-18 23:52:30 | Main gate closed, no activity
+Frame 1051 | 2026-12-18 23:52:45 | Main gate closed, no activity
+Frame 1052 | 2026-12-18 23:53:00 | No activity in the parking lot
+Frame 1053 | 2026-12-18 23:53:15 | No activity in the parking lot
+Frame 1054 | 2026-12-18 23:53:30 | Parking area quiet, no movement
+Frame 1055 | 2026-12-18 23:53:45 | Parking area quiet, no movement
+Frame 1056 | 2026-12-18 23:54:00 | the uniformed security guard doing rounds by the office
+Frame 1057 | 2026-12-18 23:54:15 | a security guard in uniform doing rounds by the office
+Frame 1058 | 2026-12-18 23:54:30 | the uniformed security guard doing rounds by the office
+Frame 1059 | 2026-12-18 23:54:45 | a security guard in uniform doing rounds by the office
+Frame 1060 | 2026-12-18 23:55:00 | No activity along the north fence
+Frame 1061 | 2026-12-18 23:55:15 | Fence line clear, no movement
+Frame 1062 | 2026-12-18 23:55:30 | Fence line clear, no movement
+Frame 1063 | 2026-12-18 23:55:45 | Fence line clear, no movement
+Frame 1064 | 2026-12-18 23:56:00 | Fuel store locked, no one around
+Frame 1065 | 2026-12-18 23:56:15 | Fuel store locked, no one around
+Frame 1066 | 2026-12-18 23:56:30 | Fuel store locked, no one around
+Frame 1067 | 2026-12-18 23:56:45 | No activity at the fuel store
+Frame 1068 | 2026-12-18 23:57:00 | Loading bays empty, no movement
+Frame 1069 | 2026-12-18 23:57:15 | Loading bays empty, no movement
+Frame 1070 | 2026-12-18 23:57:30 | Loading bays empty, no movement
+Frame 1071 | 2026-12-18 23:57:45 | No activity at the loading dock
+Frame 1072 | 2026-12-18 23:58:00 | Garage shutters closed, no activity
+Frame 1073 | 2026-12-18 23:58:15 | No movement around the garage
+Frame 1074 | 2026-12-18 23:58:30 | Garage shutters closed, no activity
+Frame 1075 | 2026-12-18 23:58:45 | No movement around the garage
+Frame 1076 | 2026-12-18 23:59:00 | a person in a dark hoodie standing near the gate, looking around
+Frame 1077 | 2026-12-18 23:59:15 | a person in a dark hoodie standing near the gate, looking around
+Frame 1078 | 2026-12-18 23:59:30 | an individual in a dark hoodie standing near the gate, looking around
+Frame 1079 | 2026-12-18 23:59:45 | an individual in a dark hoodie standing near the gate, looking around
+Frame 1080 | 2026-12-19 00:00:00 | No activity in the parking lot
+Frame 1081 | 2026-12-19 00:00:15 | No activity in the parking lot
+Frame 1082 | 2026-12-19 00:00:30 | No activity in the parking lot
+Frame 1083 | 2026-12-19 00:00:45 | Parking area quiet, no movement
+Frame 1084 | 2026-12-19 00:01:00 | Office block quiet, no one outside
+Frame 1085 | 2026-12-19 00:01:15 | No activity around the office
+Frame 1086 | 2026-12-19 00:01:30 | Office block quiet, no one outside
+Frame 1087 | 2026-12-19 00:01:45 | Office block quiet, no one outside
+Frame 1088 | 2026-12-19 00:02:00 | No activity along the north fence
+Frame 1089 | 2026-12-19 00:02:15 | Fence line clear, no movement
+Frame 1090 | 2026-12-19 00:02:30 | No activity along the north fence
+Frame 1091 | 2026-12-19 00:02:45 | Fence line clear, no movement
+Frame 1092 | 2026-12-19 00:03:00 | Fuel store locked, no one around
+Frame 1093 | 2026-12-19 00:03:15 | No activity at the fuel store
+Frame 1094 | 2026-12-19 00:03:30 | Fuel store locked, no one around
+Frame 1095 | 2026-12-19 00:03:45 | No activity at the fuel store
+Frame 1096 | 2026-12-19 00:04:00 | Loading bays empty, no movement
+Frame 1097 | 2026-12-19 00:04:15 | No activity at the loading dock
+Frame 1098 | 2026-12-19 00:04:30 | No activity at the loading dock
+Frame 1099 | 2026-12-19 00:04:45 | No activity at the loading dock
+Frame 1100 | 2026-12-19 00:05:00 | No movement around the garage
+Frame 1101 | 2026-12-19 00:05:15 | No movement around the garage
+Frame 1102 | 2026-12-19 00:05:30 | No movement around the garage
+Frame 1103 | 2026-12-19 00:05:45 | No movement around the garage
+Frame 1104 | 2026-12-19 00:06:00 | an individual in a dark hoodie standing near the gate, looking around
+Frame 1105 | 2026-12-19 00:06:15 | an individual in a dark hoodie standing near the gate, looking around
+Frame 1106 | 2026-12-19 00:06:30 | a figure in a dark hoodie standing near the gate, looking around
+Frame 1107 | 2026-12-19 00:06:45 | a person in a dark hoodie standing near the gate, looking around
+Frame 1108 | 2026-12-19 00:07:00 | Parking area quiet, no movement
+Frame 1109 | 2026-12-19 00:07:15 | Parking area quiet, no movement
+Frame 1110 | 2026-12-19 00:07:30 | No activity in the parking lot
+Frame 1111 | 2026-12-19 00:07:45 | Parking area quiet, no movement
+Frame 1112 | 2026-12-19 00:08:00 | No activity around the office
+Frame 1113 | 2026-12-19 00:08:15 | No activity around the office
+Frame 1114 | 2026-12-19 00:08:30 | No activity around the office
+Frame 1115 | 2026-12-19 00:08:45 | No activity around the office
+Frame 1116 | 2026-12-19 00:09:00 | Fence line clear, no movement
+Frame 1117 | 2026-12-19 00:09:15 | Fence line clear, no movement
+Frame 1118 | 2026-12-19 00:09:30 | Fence line clear, no movement
+Frame 1119 | 2026-12-19 00:09:45 | No activity along the north fence
+Frame 1120 | 2026-12-19 00:10:00 | Fuel store locked, no one around
+Frame 1121 | 2026-12-19 00:10:15 | Fuel store locked, no one around
+Frame 1122 | 2026-12-19 00:10:30 | Fuel store locked, no one around
+Frame 1123 | 2026-12-19 00:10:45 | No activity at the fuel store
+Frame 1124 | 2026-12-19 00:11:00 | Loading bays empty, no movement
+Frame 1125 | 2026-12-19 00:11:15 | No activity at the loading dock
+Frame 1126 | 2026-12-19 00:11:30 | Loading bays empty, no movement
+Frame 1127 | 2026-12-19 00:11:45 | No activity at the loading dock
+Frame 1128 | 2026-12-19 00:12:00 | Garage shutters closed, no activity
+Frame 1129 | 2026-12-19 00:12:15 | Garage shutters closed, no activity
+Frame 1130 | 2026-12-19 00:12:30 | No movement around the garage
+Frame 1131 | 2026-12-19 00:12:45 | Garage shutters closed, no activity
+Frame 1132 | 2026-12-19 00:13:00 | Main gate closed, no activity
+Frame 1133 | 2026-12-19 00:13:15 | Main gate closed, no activity
+Frame 1134 | 2026-12-19 00:13:30 | No one at the gate, barrier down
+Frame 1135 | 2026-12-19 00:13:45 | Main gate closed, no activity
+Frame 1136 | 2026-12-19 00:14:00 | Parking area quiet, no movement
+Frame 1137 | 2026-12-19 00:14:15 | Parking area quiet, no movement
+Frame 1138 | 2026-12-19 00:14:30 | Parking area quiet, no movement
+Frame 1139 | 2026-12-19 00:14:45 | No activity in the parking lot
+Frame 1140 | 2026-12-19 00:15:00 | No activity around the office
+Frame 1141 | 2026-12-19 00:15:15 | Office block quiet, no one outside
+Frame 1142 | 2026-12-19 00:15:30 | Office block quiet, no one outside
+Frame 1143 | 2026-12-19 00:15:45 | No activity around the office
+Frame 1144 | 2026-12-19 00:16:00 | Fence line clear, no movement
+Frame 1145 | 2026-12-19 00:16:15 | an individual in a dark hoodie crouching by the fence
+Frame 1146 | 2026-12-19 00:16:30 | a person in a dark hoodie crouching by the fence
+Frame 1147 | 2026-12-19 00:16:45 | a person in a dark hoodie crouching by the fence
+Frame 1148 | 2026-12-19 00:17:00 | No activity at the fuel store
+Frame 1149 | 2026-12-19 00:17:15 | Fuel store locked, no one around
+Frame 1150 | 2026-12-19 00:17:30 | Fuel store locked, no one around
+Frame 1151 | 2026-12-19 00:17:45 | No activity at the fuel store
+Frame 1152 | 2026-12-19 00:18:00 | No activity at the loading dock
+Frame 1153 | 2026-12-19 00:18:15 | No activity at the loading dock
+Frame 1154 | 2026-12-19 00:18:30 | No activity at the loading dock
+Frame 1155 | 2026-12-19 00:18:45 | No activity at the loading dock
+Frame 1156 | 2026-12-19 00:19:00 | Garage shutters closed, no activity
+Frame 1157 | 2026-12-19 00:19:15 | Garage shutters closed, no activity
+Frame 1158 | 2026-12-19 00:19:30 | No movement around the garage
+Frame 1159 | 2026-12-19 00:19:45 | No movement around the garage
+Frame 1160 | 2026-12-19 00:20:00 | Gate area empty
+Frame 1161 | 2026-12-19 00:20:15 | Gate area empty
+Frame 1162 | 2026-12-19 00:20:30 | Gate area empty
+Frame 1163 | 2026-12-19 00:20:45 | Gate area empty
+Frame 1164 | 2026-12-19 00:21:00 | Parking area quiet, no movement
+Frame 1165 | 2026-12-19 00:21:15 | No activity in the parking lot
+Frame 1166 | 2026-12-19 00:21:30 | Parking area quiet, no movement
+Frame 1167 | 2026-12-19 00:21:45 | Parking area quiet, no movement
+Frame 1168 | 2026-12-19 00:22:00 | No activity around the office
+Frame 1169 | 2026-12-19 00:22:15 | Office block quiet, no one outside
+Frame 1170 | 2026-12-19 00:22:30 | No activity around the office
+Frame 1171 | 2026-12-19 00:22:45 | No activity around the office
+Frame 1172 | 2026-12-19 00:23:00 | the uniformed security guard checking the fence with a torch; a stray dog trotting along the fence
+Frame 1173 | 2026-12-19 00:23:15 | the uniformed security guard checking the fence with a torch; a stray dog trotting along the fence
+Frame 1174 | 2026-12-19 00:23:30 | the uniformed security guard checking the fence with a torch; a stray dog trotting along the fence
+Frame 1175 | 2026-12-19 00:23:45 | a security guard in uniform checking the fence with a torch; a stray dog trotting along the fence
+Frame 1176 | 2026-12-19 00:24:00 | No activity at the fuel store
+Frame 1177 | 2026-12-19 00:24:15 | Fuel store locked, no one around
+Frame 1178 | 2026-12-19 00:24:30 | No activity at the fuel store
+Frame 1179 | 2026-12-19 00:24:45 | Fuel store locked, no one around
+Frame 1180 | 2026-12-19 00:25:00 | No activity at the loading dock
+Frame 1181 | 2026-12-19 00:25:15 | Loading bays empty, no movement
+Frame 1182 | 2026-12-19 00:25:30 | Loading bays empty, no movement
+Frame 1183 | 2026-12-19 00:25:45 | Loading bays empty, no movement
+Frame 1184 | 2026-12-19 00:26:00 | No movement around the garage
+Frame 1185 | 2026-12-19 00:26:15 | Garage shutters closed, no activity
+Frame 1186 | 2026-12-19 00:26:30 | Garage shutters closed, no activity
+Frame 1187 | 2026-12-19 00:26:45 | Garage shutters closed, no activity
+Frame 1188 | 2026-12-19 00:27:00 | No one at the gate, barrier down
+Frame 1189 | 2026-12-19 00:27:15 | Gate area empty
+Frame 1190 | 2026-12-19 00:27:30 | Main gate closed, no activity
+Frame 1191 | 2026-12-19 00:27:45 | Main gate closed, no activity
+Frame 1192 | 2026-12-19 00:28:00 | Parking area quiet, no movement
+Frame 1193 | 2026-12-19 00:28:15 | No activity in the parking lot
+Frame 1194 | 2026-12-19 00:28:30 | Parking area quiet, no movement
+Frame 1195 | 2026-12-19 00:28:45 | Parking area quiet, no movement
+Frame 1196 | 2026-12-19 00:29:00 | the uniformed security guard doing rounds by the office
+Frame 1197 | 2026-12-19 00:29:15 | the uniformed security guard doing rounds by the office
+Frame 1198 | 2026-12-19 00:29:30 | the uniformed security guard doing rounds by the office
+Frame 1199 | 2026-12-19 00:29:45 | a security guard in uniform doing rounds by the office
+Frame 1200 | 2026-12-19 03:00:00 | Main gate closed, no activity
+Frame 1201 | 2026-12-19 03:00:15 | No one at the gate, barrier down
+Frame 1202 | 2026-12-19 03:00:30 | Gate area empty
+Frame 1203 | 2026-12-19 03:00:45 | No one at the gate, barrier down
+Frame 1204 | 2026-12-19 03:01:00 | No activity in the parking lot
+Frame 1205 | 2026-12-19 03:01:15 | No activity in the parking lot
+Frame 1206 | 2026-12-19 03:01:30 | Parking area quiet, no movement
+Frame 1207 | 2026-12-19 03:01:45 | Parking area quiet, no movement
+Frame 1208 | 2026-12-19 03:02:00 | the uniformed security guard doing rounds by the office
+Frame 1209 | 2026-12-19 03:02:15 | the uniformed security guard doing rounds by the office
+Frame 1210 | 2026-12-19 03:02:30 | a security guard in uniform doing rounds by the office
+Frame 1211 | 2026-12-19 03:02:45 | a security guard in uniform doing rounds by the office
+Frame 1212 | 2026-12-19 03:03:00 | Fence line clear, no movement
+Frame 1213 | 2026-12-19 03:03:15 | No activity along the north fence
+Frame 1214 | 2026-12-19 03:03:30 | Fence line clear, no movement
+Frame 1215 | 2026-12-19 03:03:45 | No activity along the north fence
+Frame 1216 | 2026-12-19 03:04:00 | Fuel store locked, no one around
+Frame 1217 | 2026-12-19 03:04:15 | Fuel store locked, no one around
+Frame 1218 | 2026-12-19 03:04:30 | No activity at the fuel store
+Frame 1219 | 2026-12-19 03:04:45 | Fuel store locked, no one around
+Frame 1220 | 2026-12-19 03:05:00 | a black sedan with headlights off idling with the engine running
+Frame 1221 | 2026-12-19 03:05:15 | a black sedan idling with the engine running
+Frame 1222 | 2026-12-19 03:05:30 | a black sedan with headlights off idling with the engine running
+Frame 1223 | 2026-12-19 03:05:45 | a black sedan idling with the engine running
+Frame 1224 | 2026-12-19 03:06:00 | Garage shutters closed, no activity
+Frame 1225 | 2026-12-19 03:06:15 | No movement around the garage
+Frame 1226 | 2026-12-19 03:06:30 | No movement around the garage
+Frame 1227 | 2026-12-19 03:06:45 | Garage shutters closed, no activity
+Frame 1228 | 2026-12-19 03:07:00 | Gate area empty
+Frame 1229 | 2026-12-19 03:07:15 | No one at the gate, barrier down
+Frame 1230 | 2026-12-19 03:07:30 | No one at the gate, barrier down
+Frame 1231 | 2026-12-19 03:07:45 | No one at the gate, barrier down
+Frame 1232 | 2026-12-19 03:08:00 | No activity in the parking lot
+Frame 1233 | 2026-12-19 03:08:15 | Parking area quiet, no movement
+Frame 1234 | 2026-12-19 03:08:30 | No activity in the parking lot
+Frame 1235 | 2026-12-19 03:08:45 | Parking area quiet, no movement
+Frame 1236 | 2026-12-19 03:09:00 | a security guard in uniform doing rounds by the office
+Frame 1237 | 2026-12-19 03:09:15 | a security guard in uniform doing rounds by the office
+Frame 1238 | 2026-12-19 03:09:30 | a security guard in uniform doing rounds by the office
+Frame 1239 | 2026-12-19 03:09:45 | a security guard in uniform doing rounds by the office
+Frame 1240 | 2026-12-19 03:10:00 | No activity along the north fence
+Frame 1241 | 2026-12-19 03:10:15 | Fence line clear, no movement
+Frame 1242 | 2026-12-19 03:10:30 | Fence line clear, no movement
+Frame 1243 | 2026-12-19 03:10:45 | Fence line clear, no movement
+Frame 1244 | 2026-12-19 03:11:00 | an individual in a black jacket near the fuel drums
+Frame 1245 | 2026-12-19 03:11:15 | an individual in a black jacket near the fuel drums
+Frame 1246 | 2026-12-19 03:11:30 | an individual in a black jacket near the fuel drums
+Frame 1247 | 2026-12-19 03:11:45 | a person in a black jacket near the fuel drums
+Frame 1248 | 2026-12-19 03:12:00 | a black sedan idling with the engine running
+Frame 1249 | 2026-12-19 03:12:15 | a black sedan with headlights off idling with the engine running
+Frame 1250 | 2026-12-19 03:12:30 | a black sedan idling with the engine running
+Frame 1251 | 2026-12-19 03:12:45 | a black sedan with headlights off idling with the engine running
+Frame 1252 | 2026-12-19 03:13:00 | Garage shutters closed, no activity
+Frame 1253 | 2026-12-19 03:13:15 | No movement around the garage
+Frame 1254 | 2026-12-19 03:13:30 | No movement around the garage
+Frame 1255 | 2026-12-19 03:13:45 | Garage shutters closed, no activity
+Frame 1256 | 2026-12-19 03:14:00 | Main gate closed, no activity
+Frame 1257 | 2026-12-19 03:14:15 | No one at the gate, barrier down
+Frame 1258 | 2026-12-19 03:14:30 | Main gate closed, no activity
+Frame 1259 | 2026-12-19 03:14:45 | No one at the gate, barrier down
+Frame 1260 | 2026-12-19 03:15:00 | Parking area quiet, no movement
+Frame 1261 | 2026-12-19 03:15:15 | Parking area quiet, no movement
+Frame 1262 | 2026-12-19 03:15:30 | Parking area quiet, no movement
+Frame 1263 | 2026-12-19 03:15:45 | No activity in the parking lot
+Frame 1264 | 2026-12-19 03:16:00 | a security guard in uniform doing rounds by the office
+Frame 1265 | 2026-12-19 03:16:15 | the uniformed security guard doing rounds by the office
+Frame 1266 | 2026-12-19 03:16:30 | the uniformed security guard doing rounds by the office
+Frame 1267 | 2026-12-19 03:16:45 | a security guard in uniform doing rounds by the office
+Frame 1268 | 2026-12-19 03:17:00 | Fence line clear, no movement
+Frame 1269 | 2026-12-19 03:17:15 | Fence line clear, no movement
+Frame 1270 | 2026-12-19 03:17:30 | No activity along the north fence
+Frame 1271 | 2026-12-19 03:17:45 | Fence line clear, no movement
+Frame 1272 | 2026-12-19 03:18:00 | No activity at the fuel store
+Frame 1273 | 2026-12-19 03:18:15 | No activity at the fuel store
+Frame 1274 | 2026-12-19 03:18:30 | Fuel store locked, no one around
+Frame 1275 | 2026-12-19 03:18:45 | No activity at the fuel store
+Frame 1276 | 2026-12-19 03:19:00 | a black sedan with headlights off idling with the engine running
+Frame 1277 | 2026-12-19 03:19:15 | a black sedan idling with the engine running
+Frame 1278 | 2026-12-19 03:19:30 | a black sedan idling with the engine running
+Frame 1279 | 2026-12-19 03:19:45 | a black sedan with headlights off idling with the engine running
+Frame 1280 | 2026-12-19 03:20:00 | Garage shutters closed, no activity
+Frame 1281 | 2026-12-19 03:20:15 | No movement around the garage
+Frame 1282 | 2026-12-19 03:20:30 | No movement around the garage
+Frame 1283 | 2026-12-19 03:20:45 | Garage shutters closed, no activity
+Frame 1284 | 2026-12-19 03:21:00 | Gate area empty
+Frame 1285 | 2026-12-19 03:21:15 | Gate area empty
+Frame 1286 | 2026-12-19 03:21:30 | Gate area empty
+Frame 1287 | 2026-12-19 03:21:45 | Main gate closed, no activity
+Frame 1288 | 2026-12-19 03:22:00 | Parking area quiet, no movement
+Frame 1289 | 2026-12-19 03:22:15 | No activity in the parking lot
+Frame 1290 | 2026-12-19 03:22:30 | No activity in the parking lot
+Frame 1291 | 2026-12-19 03:22:45 | Parking area quiet, no movement
+Frame 1292 | 2026-12-19 03:23:00 | a security guard in uniform doing rounds by the office
+Frame 1293 | 2026-12-19 03:23:15 | a security guard in uniform doing rounds by the office
+Frame 1294 | 2026-12-19 03:23:30 | a security guard in uniform doing rounds by the office
+Frame 1295 | 2026-12-19 03:23:45 | a security guard in uniform doing rounds by the office
+Frame 1296 | 2026-12-19 03:24:00 | Fence line clear, no movement
+Frame 1297 | 2026-12-19 03:24:15 | No activity along the north fence
+Frame 1298 | 2026-12-19 03:24:30 | Fence line clear, no movement
+Frame 1299 | 2026-12-19 03:24:45 | Fence line clear, no movement
+Frame 1300 | 2026-12-19 03:25:00 | No activity at the fuel store
+Frame 1301 | 2026-12-19 03:25:15 | No activity at the fuel store
+Frame 1302 | 2026-12-19 03:25:30 | No activity at the fuel store
+Frame 1303 | 2026-12-19 03:25:45 | No activity at the fuel store
+Frame 1304 | 2026-12-19 03:26:00 | No activity at the loading dock
+Frame 1305 | 2026-12-19 03:26:15 | Loading bays empty, no movement
+Frame 1306 | 2026-12-19 03:26:30 | Loading bays empty, no movement
+Frame 1307 | 2026-12-19 03:26:45 | No activity at the loading dock
+Frame 1308 | 2026-12-19 03:27:00 | No movement around the garage
+Frame 1309 | 2026-12-19 03:27:15 | No movement around the garage
+Frame 1310 | 2026-12-19 03:27:30 | Garage shutters closed, no activity
+Frame 1311 | 2026-12-19 03:27:45 | No movement around the garage
+Frame 1312 | 2026-12-19 03:28:00 | No one at the gate, barrier down
+Frame 1313 | 2026-12-19 03:28:15 | Main gate closed, no activity
+Frame 1314 | 2026-12-19 03:28:30 | No one at the gate, barrier down
+Frame 1315 | 2026-12-19 03:28:45 | Main gate closed, no activity
+Frame 1316 | 2026-12-19 03:29:00 | Parking area quiet, no movement
+Frame 1317 | 2026-12-19 03:29:15 | No activity in the parking lot
+Frame 1318 | 2026-12-19 03:29:30 | No activity in the parking lot
+Frame 1319 | 2026-12-19 03:29:45 | Parking area quiet, no movement
+Frame 1320 | 2026-12-19 03:30:00 | the uniformed security guard doing rounds by the office
+Frame 1321 | 2026-12-19 03:30:15 | Office block quiet, no one outside
+Frame 1322 | 2026-12-19 03:30:30 | a security guard in uniform doing rounds by the office
+Frame 1323 | 2026-12-19 03:30:45 | a security guard in uniform doing rounds by the office
+Frame 1324 | 2026-12-19 03:31:00 | Fence line clear, no movement
+Frame 1325 | 2026-12-19 03:31:15 | No activity along the north fence
+Frame 1326 | 2026-12-19 03:31:30 | No activity along the north fence
+Frame 1327 | 2026-12-19 03:31:45 | Fence line clear, no movement
+Frame 1328 | 2026-12-19 03:32:00 | No activity at the fuel store
+Frame 1329 | 2026-12-19 03:32:15 | No activity at the fuel store
+Frame 1330 | 2026-12-19 03:32:30 | No activity at the fuel store
+Frame 1331 | 2026-12-19 03:32:45 | No activity at the fuel store
+Frame 1332 | 2026-12-19 03:33:00 | Loading bays empty, no movement
+Frame 1333 | 2026-12-19 03:33:15 | No activity at the loading dock
+Frame 1334 | 2026-12-19 03:33:30 | Loading bays empty, no movement
+Frame 1335 | 2026-12-19 03:33:45 | Loading bays empty, no movement
+Frame 1336 | 2026-12-19 03:34:00 | No movement around the garage
+Frame 1337 | 2026-12-19 03:34:15 | No movement around the garage
+Frame 1338 | 2026-12-19 03:34:30 | Garage shutters closed, no activity
+Frame 1339 | 2026-12-19 03:34:45 | No movement around the garage
+Frame 1340 | 2026-12-19 03:35:00 | Main gate closed, no activity
+Frame 1341 | 2026-12-19 03:35:15 | No one at the gate, barrier down
+Frame 1342 | 2026-12-19 03:35:30 | No one at the gate, barrier down
+Frame 1343 | 2026-12-19 03:35:45 | Main gate closed, no activity
+Frame 1344 | 2026-12-19 03:36:00 | Parking area quiet, no movement
+Frame 1345 | 2026-12-19 03:36:15 | Parking area quiet, no movement
+Frame 1346 | 2026-12-19 03:36:30 | No activity in the parking lot
+Frame 1347 | 2026-12-19 03:36:45 | Parking area quiet, no movement
+Frame 1348 | 2026-12-19 03:37:00 | the uniformed security guard doing rounds by the office
+Frame 1349 | 2026-12-19 03:37:15 | a security guard in uniform doing rounds by the office
+Frame 1350 | 2026-12-19 03:37:30 | a security guard in uniform doing rounds by the office
+Frame 1351 | 2026-12-19 03:37:45 | a security guard in uniform doing rounds by the office
+Frame 1352 | 2026-12-19 03:38:00 | No activity along the north fence
+Frame 1353 | 2026-12-19 03:38:15 | No activity along the north fence
+Frame 1354 | 2026-12-19 03:38:30 | Fence line clear, no movement
+Frame 1355 | 2026-12-19 03:38:45 | Fence line clear, no movement
+Frame 1356 | 2026-12-19 03:39:00 | Fuel store locked, no one around
+Frame 1357 | 2026-12-19 03:39:15 | Fuel store locked, no one around
+Frame 1358 | 2026-12-19 03:39:30 | No activity at the fuel store
+Frame 1359 | 2026-12-19 03:39:45 | Fuel store locked, no one around
+Frame 1360 | 2026-12-19 03:40:00 | Loading bays empty, no movement
+Frame 1361 | 2026-12-19 03:40:15 | No activity at the loading dock
+Frame 1362 | 2026-12-19 03:40:30 | Loading bays empty, no movement
+Frame 1363 | 2026-12-19 03:40:45 | No activity at the loading dock
+Frame 1364 | 2026-12-19 03:41:00 | No movement around the garage
+Frame 1365 | 2026-12-19 03:41:15 | No movement around the garage
+Frame 1366 | 2026-12-19 03:41:30 | Garage shutters closed, no activity
+Frame 1367 | 2026-12-19 03:41:45 | No movement around the garage
+Frame 1368 | 2026-12-19 03:42:00 | Main gate closed, no activity
+Frame 1369 | 2026-12-19 03:42:15 | No one at the gate, barrier down
+Frame 1370 | 2026-12-19 03:42:30 | No one at the gate, barrier down
+Frame 1371 | 2026-12-19 03:42:45 | Main gate closed, no activity
+Frame 1372 | 2026-12-19 03:43:00 | Parking area quiet, no movement
+Frame 1373 | 2026-12-19 03:43:15 | No activity in the parking lot
+Frame 1374 | 2026-12-19 03:43:30 | No activity in the parking lot
+Frame 1375 | 2026-12-19 03:43:45 | Parking area quiet, no movement
+Frame 1376 | 2026-12-19 03:44:00 | the uniformed security guard doing rounds by the office
+Frame 1377 | 2026-12-19 03:44:15 | a security guard in uniform doing rounds by the office
+Frame 1378 | 2026-12-19 03:44:30 | a security guard in uniform doing rounds by the office
+Frame 1379 | 2026-12-19 03:44:45 | the uniformed security guard doing rounds by the office

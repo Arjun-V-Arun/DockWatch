@@ -1,0 +1,8 @@
+streamlit>=1.40
+pydeck>=0.9
+pandas>=2.2
+numpy>=1.26
+pyyaml>=6.0
+scikit-learn>=1.4
+openai>=1.40
+fastembed>=0.4

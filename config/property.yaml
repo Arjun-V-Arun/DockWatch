@@ -1,0 +1,32 @@
+# The monitored property. Zones are rectangles in local metres (x = east, y = north)
+# around the drone dock at the origin. Telemetry reports latitude/longitude; the
+# pipeline converts that back to x/y and looks up which zone the drone is over.
+name: Riverside Logistics Yard
+origin: {lat: 18.5600, lon: 73.7800}
+
+zones:
+  main_gate:    {name: Main Gate,    tags: [perimeter, entry],  polygon: [[-12, -82], [12, -82], [12, -60], [-12, -60]]}
+  parking_lot:  {name: Parking Lot,  tags: [],                  polygon: [[-85, -60], [-20, -60], [-20, 0], [-85, 0]]}
+  office:       {name: Office,       tags: [],                  polygon: [[-85, 10], [-20, 10], [-20, 52], [-85, 52]]}
+  north_fence:  {name: North Fence,  tags: [perimeter],         polygon: [[-100, 60], [100, 60], [100, 78], [-100, 78]]}
+  fuel_store:   {name: Fuel Store,   tags: [restricted],        polygon: [[60, 44], [92, 44], [92, 58], [60, 58]]}
+  loading_dock: {name: Loading Dock, tags: [],                  polygon: [[20, 0], [92, 0], [92, 40], [20, 40]]}
+  garage:       {name: Garage,       tags: [],                  polygon: [[20, -60], [75, -60], [75, -18], [20, -18]]}
+  dock:         {name: Drone Dock,   tags: [],                  polygon: [[-10, -10], [10, -10], [10, 10], [-10, 10]]}
+
+# Vehicles the owner has registered. Anything else counts as an unknown vehicle.
+known_vehicles:
+  - {label: white Toyota Hiace, note: staff van}
+  - {label: grey Honda City, note: site manager}
+  - {label: yellow forklift, note: yard forklift}
+
+patrol:
+  route: [main_gate, parking_lot, office, north_fence, fuel_store, loading_dock, garage]
+  frame_interval_s: 15        # one frame every 15 s
+  frames_per_look: 4          # the drone spends 60 s over each zone
+  altitude_m: 40
+  battery_drain_pct_per_min: 1.1
+  rtl_battery_pct: 20         # return to dock below this
+  min_battery_for_hold_pct: 30
+  max_hold_s: 300             # longest the agent may keep the drone over one zone
+  night: "22:00-06:00"

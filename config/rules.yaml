@@ -1,0 +1,97 @@
+# Alert rules. Rules, not the LLM, decide whether an alert fires: they are
+# deterministic, testable and explainable. The LLM only writes the explanation.
+#
+# match fields (all optional, all must hold):
+#   kinds:          detection kinds (vehicle, person, animal, hazard, gate)
+#   labels_any:     substrings, any of which must appear in the label
+#   zones / zone_tags: where it must be (tags come from property.yaml)
+#   time:           "HH:MM-HH:MM", may cross midnight
+#   min_dwell_s:    seconds the entity has stayed in this zone
+#   min_visits:     separate visits so far (needs evidence it left in between)
+#   exclude_roles:  person roles that never trigger the rule (guard, worker)
+#   unknown_vehicle: true = vehicle not in known_vehicles
+#   telemetry:      battery_lt / wind_gt thresholds on drone telemetry
+# Message placeholders: {Label} {label} {zone_name} {time} {dwell_min} {visits}
+#                       {first_seen} {battery} {wind}
+
+rules:
+  - id: night_loitering
+    category: security
+    severity: critical
+    description: A person stays near the gate or fence at night.
+    match: {kinds: [person], zone_tags: [perimeter], time: "22:00-06:00", min_dwell_s: 120, exclude_roles: [guard]}
+    cooldown_s: 1800
+    message: "Person loitering at {zone_name}, {time} ({dwell_min} min so far)."
+    recommendation: "Dispatch the guard to {zone_name} and keep the drone on station; check the gate camera for a face."
+
+  - id: perimeter_night
+    category: security
+    severity: high
+    description: A person at the north fence at night.
+    match: {kinds: [person], zones: [north_fence], time: "22:00-06:00", exclude_roles: [guard]}
+    cooldown_s: 1800
+    message: "Person at {zone_name} at night, {time}."
+    recommendation: "Check the fence line for damage and send the guard round the north side."
+
+  - id: restricted_zone
+    category: security
+    severity: high
+    description: Anyone except site workers inside a restricted zone.
+    match: {kinds: [person], zone_tags: [restricted], exclude_roles: [worker, guard]}
+    cooldown_s: 1800
+    message: "{Label} inside {zone_name}, {time}."
+    recommendation: "Treat as a possible theft or tampering attempt at the fuel store; dispatch the guard."
+
+  - id: vehicle_after_hours
+    category: security
+    severity: high
+    description: An unregistered vehicle on site at night.
+    match: {kinds: [vehicle], unknown_vehicle: true, time: "22:00-06:00"}
+    cooldown_s: 3600
+    message: "Unregistered {label} at {zone_name} after hours, {time}."
+    recommendation: "Record the plate if visible and alert the site manager; do not approach alone."
+
+  - id: fire_smoke
+    category: safety
+    severity: critical
+    description: Smoke or fire seen anywhere.
+    match: {kinds: [hazard], labels_any: [smoke, fire]}
+    cooldown_s: 1800
+    message: "{Label} detected at {zone_name}, {time}."
+    recommendation: "Call the fire service, evacuate {zone_name}, and keep the drone overhead to watch the spread."
+
+  - id: gate_open_after_hours
+    category: security
+    severity: medium
+    description: The main gate left open in the evening or at night.
+    match: {kinds: [gate], labels_any: [open], time: "21:00-06:00"}
+    cooldown_s: 3600
+    message: "Main gate left open at {time}."
+    recommendation: "Ask the guard to close and lock the main gate."
+
+  - id: repeat_unknown_vehicle
+    category: security
+    severity: info
+    description: The same unregistered vehicle comes back on a separate visit.
+    match: {kinds: [vehicle], unknown_vehicle: true, min_visits: 2}
+    cooldown_s: 86400
+    message: "{Label} entered {visits} times today (first seen {first_seen}); now at {zone_name}, {time}."
+    recommendation: "Confirm with the site manager whether this vehicle is expected; add it to known vehicles if so."
+
+  - id: low_battery
+    category: safety
+    severity: medium
+    description: Drone battery below the return-to-dock threshold.
+    match: {telemetry: {battery_lt: 20}}
+    cooldown_s: 3600
+    message: "Drone battery at {battery}%, returning to dock, {time}."
+    recommendation: "Patrol coverage pauses until the drone recharges; check the dock charger if this repeats."
+
+  - id: high_wind
+    category: safety
+    severity: medium
+    description: Wind above the safe operating limit.
+    match: {telemetry: {wind_gt: 12}}
+    cooldown_s: 3600
+    message: "High wind {wind} m/s during patrol, {time}."
+    recommendation: "Shorten the patrol or hold the drone in the dock until wind drops below 10 m/s."

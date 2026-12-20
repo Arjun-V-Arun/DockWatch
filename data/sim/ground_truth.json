@@ -1,0 +1,80 @@
+[
+  {
+    "rule_id": "repeat_unknown_vehicle",
+    "zones": [
+      "main_gate",
+      "garage"
+    ],
+    "start": "2026-12-18T12:18:00",
+    "end": "2026-12-18T12:54:00",
+    "note": "Blue Ford F150, second visit"
+  },
+  {
+    "rule_id": "high_wind",
+    "zones": null,
+    "start": "2026-12-18T17:00:00",
+    "end": "2026-12-18T17:45:00",
+    "note": "Gusts above 12 m/s"
+  },
+  {
+    "rule_id": "fire_smoke",
+    "zones": [
+      "garage"
+    ],
+    "start": "2026-12-18T17:20:00",
+    "end": "2026-12-18T17:45:00",
+    "note": "Smoke from the garage roof"
+  },
+  {
+    "rule_id": "gate_open_after_hours",
+    "zones": [
+      "main_gate"
+    ],
+    "start": "2026-12-18T21:10:00",
+    "end": "2026-12-18T21:45:00",
+    "note": "Gate left open"
+  },
+  {
+    "rule_id": "night_loitering",
+    "zones": [
+      "main_gate"
+    ],
+    "start": "2026-12-18T23:58:00",
+    "end": "2026-12-19T00:12:00",
+    "note": "Person in dark hoodie at the gate"
+  },
+  {
+    "rule_id": "perimeter_night",
+    "zones": [
+      "north_fence"
+    ],
+    "start": "2026-12-19T00:13:00",
+    "end": "2026-12-19T00:21:00",
+    "note": "Same person moves to the fence"
+  },
+  {
+    "rule_id": "vehicle_after_hours",
+    "zones": [
+      "loading_dock"
+    ],
+    "start": "2026-12-19T03:04:00",
+    "end": "2026-12-19T03:21:00",
+    "note": "Black sedan idling, lights off"
+  },
+  {
+    "rule_id": "restricted_zone",
+    "zones": [
+      "fuel_store"
+    ],
+    "start": "2026-12-19T03:06:00",
+    "end": "2026-12-19T03:17:00",
+    "note": "Person in black jacket at the fuel drums"
+  },
+  {
+    "rule_id": "low_battery",
+    "zones": null,
+    "start": "2026-12-19T03:00:00",
+    "end": "2026-12-19T03:45:00",
+    "note": "Half-charged battery drops below 20% about 03:29"
+  }
+]
